@@ -2,13 +2,13 @@
   "docx": "doc/专项设计论文.docx",
   "pdf": "doc/专项设计论文.pdf",
   "pages": 45,
-  "cjk_chars": 16142,
-  "latin_tokens": 1551,
+  "cjk_chars": 16286,
+  "latin_tokens": 1242,
   "toc_count": 1,
   "toc_updated": true,
   "pdf_producer": "LibreOffice 25.2.3.2 (X86_64)",
   "generated_at": "2026-12-25",
-  "note": "docx 由 doc/tools/build_docx.py 重建；目录域由 LibreOffice 更新后导出 PDF。沙箱无宋体/黑体，PDF 以 Noto Serif/Sans CJK 代替；最终提交前请在装有 Word 的 Windows 环境运行 doc/tools/finalize_docx.py 并用宋体/黑体导出 PDF。",
+  "note": "按《广东工业大学毕业设计（论文）手册》核对后重建：docx 由 doc/tools/build_docx.py 生成，目录域由 LibreOffice 更新（doc/tools/patch_toc_styles.py 把 toc1/toc2/toc3 改为一级小四号黑体、其余小四号宋体，doc/tools/restore_layout_after_uno.py 把 LibreOffice 丢失的段前段后 0.5 行与首行缩进字符数补回）。沙箱无宋体/黑体，PDF 以 Noto Serif/Sans CJK 代替；最终提交前请在装有 Word 的 Windows 环境运行 doc/tools/finalize_docx.py，用宋体/黑体导出 PDF。cjk_chars 计汉字；latin_tokens 计连续拉丁字母串。本次（第二轮 AIGC 改写后）重建：ch01-7 拆为两段，正文汉字 16286、拉丁词 1242（口径同前），目录 57 条。",
   "headings": [
     {
       "text": "第 1 章 绪论",
@@ -38,7 +38,7 @@
     {
       "text": "1.5 论文组织结构",
       "level": 2,
-      "page": 2
+      "page": 3
     },
     {
       "text": "第 2 章 相关技术与文献综述",
@@ -127,12 +127,12 @@
     },
     {
       "text": "4.5.1 候选对生成",
-      "level": 2,
+      "level": 3,
       "page": 13
     },
     {
       "text": "4.5.2 记录对判定",
-      "level": 2,
+      "level": 3,
       "page": 13
     },
     {
@@ -166,7 +166,7 @@
       "page": 18
     },
     {
-      "text": "5.4 合并、报告与命令行实现",
+      "text": "5.4 合并与报告及命令行实现",
       "level": 2,
       "page": 18
     },
@@ -177,12 +177,12 @@
     },
     {
       "text": "5.5.1 服务端实现",
-      "level": 2,
+      "level": 3,
       "page": 19
     },
     {
       "text": "5.5.2 前端界面",
-      "level": 2,
+      "level": 3,
       "page": 19
     },
     {
@@ -217,12 +217,12 @@
     },
     {
       "text": "6.4.1 质量门过滤结果",
-      "level": 2,
+      "level": 3,
       "page": 28
     },
     {
       "text": "6.4.2 合并结果与字段冲突",
-      "level": 2,
+      "level": 3,
       "page": 29
     },
     {
@@ -232,12 +232,12 @@
     },
     {
       "text": "6.5.1 构造正例对召回",
-      "level": 2,
+      "level": 3,
       "page": 29
     },
     {
       "text": "6.5.2 已知负例对与消融对照",
-      "level": 2,
+      "level": 3,
       "page": 30
     },
     {

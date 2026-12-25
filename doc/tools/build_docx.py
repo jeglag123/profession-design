@@ -675,7 +675,7 @@ def add_abstract_page(document: Document, title: str, body_text: str, keywords: 
     keyword_paragraph.paragraph_format.line_spacing = 1.5
     clear_indent(keyword_paragraph)
     if english:
-        label = keyword_paragraph.add_run("Key words: ")
+        label = keyword_paragraph.add_run("Key words：")
         set_run(label, east_asia=TNR, ascii_font=TNR, size=SIZE_FOUR, bold=True)
         value = keyword_paragraph.add_run(", ".join(keywords))
         set_run(value, east_asia=TNR, ascii_font=TNR, size=SIZE_BODY)
@@ -710,7 +710,11 @@ def add_references(document: Document, registry: CitationRegistry) -> None:
         paragraph.paragraph_format.space_before = Pt(0)
         paragraph.paragraph_format.space_after = Pt(0)
         set_hanging_indent(paragraph, 420)
-        run = paragraph.add_run(f"[{number}] {entry['gbt']}")
+        citation = entry["gbt"].rstrip()
+        if citation.endswith("."):
+            # 手册 p.19：每一参考文献条目的最后均以全角“．”结束
+            citation = citation[:-1] + "．"
+        run = paragraph.add_run(f"[{number}] {citation}")
         set_run(run)
 
 
