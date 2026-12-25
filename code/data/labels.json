@@ -1,0 +1,66 @@
+{
+  "note": "默认参数下人工核查结果。verdict=duplicate 表示组内记录指向同一篇文献；verdict=not_duplicate 表示指向不同作品。group_annotations 按默认参数运行得到的组号标注，negative_pairs 按出版方 DOI 对标注，评估脚本会把 DOI 对展开为全部记录对。",
+  "annotator": "作者逐组查看题名、DOI、arXiv ID、作者与年份后人工判定",
+  "default_parameters": {
+    "title_similarity_threshold": 0.85,
+    "sequence_ratio_threshold": 0.92,
+    "max_year_gap": 1,
+    "identifier_title_floor": 0.3
+  },
+  "group_annotations": [
+    {"group_id": "G-1d5d2fafa3", "verdict": "duplicate", "reason": "两条 arXiv 记录与一条 OpenAlex 记录同为 arXiv 2306.10225，题名与三位作者一致；OpenAlex 记录的 DOI 10.48550/arxiv.2306.10225 即该预印本 DOI"},
+    {"group_id": "G-b61f88f231", "verdict": "duplicate", "reason": "四条记录 DOI 均为 10.1007/s11432-026-5026-5，其中两条 arXiv 记录带 arXiv 2406.07089；题名与作者一致，年份差异来自预印本与正式刊出时间"},
+    {"group_id": "G-8c93901528", "verdict": "duplicate", "reason": "arXiv 2401.03428 预印本与 WIREs 综述（DOI 10.1002/widm.70111）为同一作品的预印本与正式版，OpenAlex 记录同时带 arXiv ID 与出版方 DOI，构成连接证据"},
+    {"group_id": "G-5afb94a2b2", "verdict": "duplicate", "reason": "两条 arXiv 记录与一条 OpenAlex 记录同为 arXiv 2402.06694，作者与题名一致"},
+    {"group_id": "G-3930182fcc", "verdict": "duplicate", "reason": "两条 arXiv 记录与一条 OpenAlex 记录同为 arXiv 2310.01557，题名与作者一致；OpenAlex 年份 2024 为索引年份差异"},
+    {"group_id": "G-d36a371ece", "verdict": "duplicate", "reason": "arXiv 2404.13244 与 IJCAI 2024 论文（DOI 10.24963/ijcai.2024/912）为同一作品，题名、作者与年份一致"},
+    {"group_id": "G-78f34a81b1", "verdict": "duplicate", "reason": "arXiv 2312.06677 预印本与 KDD 2024 论文（DOI 10.1145/3637528.3671646）作者完全相同，OpenAlex 记录同时带 arXiv ID 与出版方 DOI；两版题名不同，属于版本差异"},
+    {"group_id": "G-fa1006f63c", "verdict": "duplicate", "reason": "Crossref 与 OpenAlex 记录 DOI 同为 10.3390/fi15060196，题名、作者与年份一致"},
+    {"group_id": "G-bf0e6ebb75", "verdict": "duplicate", "reason": "DOI 同为 10.7759/cureus.64115，题名与三位作者一致"},
+    {"group_id": "G-1687a55e86", "verdict": "duplicate", "reason": "DOI 同为 10.1063/5.0271341，单作者一致"},
+    {"group_id": "G-85455cea84", "verdict": "duplicate", "reason": "DOI 同为 10.1007/978-3-030-87687-6_10，题名与作者一致；OpenAlex 作者姓名带附加姓氏，属姓名写法差异"},
+    {"group_id": "G-4cb5d07384", "verdict": "duplicate", "reason": "DOI 同为 10.29304/jqcm.2021.13.2.816，题名与作者一致"},
+    {"group_id": "G-6b0752468d", "verdict": "duplicate", "reason": "DOI 同为 10.1093/oso/9780192845290.003.0013，单作者一致"},
+    {"group_id": "G-a37d01f68c", "verdict": "duplicate", "reason": "DOI 同为 10.1007/978-3-030-96627-0_26，题名与作者一致"},
+    {"group_id": "G-b1b3ff87d0", "verdict": "duplicate", "reason": "DOI 同为 10.1016/j.artint.2025.104421；OpenAlex 记录多一位作者，Crossref 记录作者数较少，属元数据完整度差异"},
+    {"group_id": "G-d8abe37d2f", "verdict": "duplicate", "reason": "DOI 同为 10.24963/ijcai.2021/691，单作者一致"},
+    {"group_id": "G-17cfc36de0", "verdict": "duplicate", "reason": "DOI 同为 10.1201/b23322-4，题名与单作者一致；该组与另一同名作品分属不同 DOI，未被合并"},
+    {"group_id": "G-f51176042a", "verdict": "duplicate", "reason": "DOI 同为 10.1080/00140139.2026.2618599，题名与作者一致"},
+    {"group_id": "G-27209a86a9", "verdict": "duplicate", "reason": "DOI 同为 10.4018/979-8-3693-7793-2.ch007，题名与作者一致"},
+    {"group_id": "G-d1c95a9d6d", "verdict": "duplicate", "reason": "DOI 同为 10.1111/bjop.12740，题名与作者一致"},
+    {"group_id": "G-b39a69c5a6", "verdict": "duplicate", "reason": "DOI 同为 10.1201/9781003499466-2，单作者一致"},
+    {"group_id": "G-ceb18bdaa1", "verdict": "duplicate", "reason": "DOI 同为 10.1016/b978-0-12-822952-1.00016-4，题名与作者一致；与 G-17cfc36de0 题名相同但 DOI 不同，系统保持分离"},
+    {"group_id": "G-17de462ff8", "verdict": "duplicate", "reason": "DOI 同为 10.11114/ijsss.v10i6.5731，单作者一致"},
+    {"group_id": "G-735d4d478f", "verdict": "duplicate", "reason": "DOI 同为 10.58532/nbennurgodpsw11n1，题名与作者一致"},
+    {"group_id": "G-1ab5b7b741", "verdict": "duplicate", "reason": "DOI 同为 10.1145/3590837.3590868；OpenAlex 记录把姓名缩写补全为全名，属写法差异"},
+    {"group_id": "G-2a0a8202b8", "verdict": "duplicate", "reason": "DOI 同为 10.4324/9781003320852-16；Crossref 记为 Zihao, Zhang，OpenAlex 记为 Zhang Zihao，指向同一人"},
+    {"group_id": "G-896d97189c", "verdict": "duplicate", "reason": "DOI 同为 10.58532/nbennurgodpsw4n1，题名与作者一致"},
+    {"group_id": "G-8f219b95ca", "verdict": "duplicate", "reason": "DOI 同为 10.1007/978-3-032-04845-5_10，题名与作者一致"},
+    {"group_id": "G-ba206e5303", "verdict": "duplicate", "reason": "两条 Crossref 记录与一条 OpenAlex 记录 DOI 同为 10.1007/978-3-032-21408-9_4，题名与单作者一致"},
+    {"group_id": "G-1485f51a6d", "verdict": "duplicate", "reason": "DOI 同为 10.63677/jqlap.2025.186700；OpenAlex 记录作者姓名做了缩写归并，题名一致"},
+    {"group_id": "G-f30c027461", "verdict": "duplicate", "reason": "DOI 同为 10.1201/9781042001064-202；Crossref 记为 Z Chen 等缩写，OpenAlex 记为 Z Chen 与 Yi Rui，题名一致"},
+    {"group_id": "G-f9808ef811", "verdict": "duplicate", "reason": "DOI 同为 10.54596/2958-0048-2025-4-182-194，单作者一致"},
+    {"group_id": "G-a35ce4e7fa", "verdict": "duplicate", "reason": "DOI 同为 10.20944/preprints202211.0450.v2，题名与作者一致；年份差来自在线发表与索引时间"},
+    {"group_id": "G-40dedd2886", "verdict": "duplicate", "reason": "DOI 同为 10.3390/math9010103，题名与作者一致"},
+    {"group_id": "G-cff02a54fe", "verdict": "duplicate", "reason": "DOI 同为 10.1049/icp.2022.0400；OpenAlex 记录补全了作者全名，题名一致"},
+    {"group_id": "G-99c3de49a4", "verdict": "duplicate", "reason": "DOI 同为 10.3390/app13021163，题名与作者一致"},
+    {"group_id": "G-fef7d47c1e", "verdict": "duplicate", "reason": "DOI 同为 10.1201/9781032628431-9，题名与作者一致"},
+    {"group_id": "G-3114b13c67", "verdict": "duplicate", "reason": "DOI 同为 10.62019/abbdm.v5i1.298；Crossref 第二作者只有单名，OpenAlex 同样只有单名，题名一致"},
+    {"group_id": "G-0ca8cd74e0", "verdict": "duplicate", "reason": "DOI 同为 10.1109/jbhi.2024.3464555，题名与作者一致；年份差来自在线发表与卷期年份"},
+    {"group_id": "G-b650b5ee66", "verdict": "duplicate", "reason": "DOI 同为 10.1016/j.ijhcs.2022.102922，题名与作者一致"},
+    {"group_id": "G-dcc4c10edf", "verdict": "duplicate", "reason": "DOI 同为 10.1109/icccnt56998.2023.10307140，题名与作者一致"},
+    {"group_id": "G-b808c561d4", "verdict": "duplicate", "reason": "DOI 同为 10.1016/j.cirp.2021.04.049，题名与作者一致"},
+    {"group_id": "G-1a1df52a39", "verdict": "duplicate", "reason": "DOI 同为 10.1007/978-3-032-02675-0_10，题名与作者一致"}
+  ],
+  "suspected_annotations": [
+    {"group_id": "S-17cfc36de0", "verdict": "not_duplicate", "reason": "四条记录题名归一化后都是 intelligent agents，但分属两部作品：O'Callaghan 的 10.1201/b23322-4（2023）与 Cannataro 等的 10.1016/b978-0-12-822952-1.00016-4（2022），作者完全不同；系统按 DOI 冲突降级为疑似重复并保留人工确认入口，未发生误合并"}
+  ],
+  "negative_pairs": [
+    {
+      "doi_a": "10.1201/b23322-4",
+      "doi_b": "10.1016/b978-0-12-822952-1.00016-4",
+      "verdict": "not_duplicate",
+      "reason": "两部作品题名相同但 DOI、作者与年份均不同，展开后共 4 个记录对，全部应保持分离"
+    }
+  ]
+}

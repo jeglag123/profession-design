@@ -1,0 +1,1203 @@
+{
+  "python_version": "3.12.13",
+  "platform": "Linux 6.6.69-cube.guest.3.3.1.2-gb0027f4cd117",
+  "dataset": {
+    "topic": "intelligent agent",
+    "start_year": 2021,
+    "end_year": 2026,
+    "built_at": "2026-12-25T02:40:36+00:00",
+    "files": 45,
+    "failures": 4,
+    "by_source": {
+      "arxiv": 27,
+      "crossref": 61,
+      "openalex": 50
+    }
+  },
+  "default": {
+    "input_records": 138,
+    "kept_records": 134,
+    "filtered_records": 4,
+    "filter_reasons": {
+      "front_matter": 2,
+      "non_research_type": 2
+    },
+    "merged_groups": 43,
+    "suspected_groups": 1,
+    "records_in_merged_groups": 96,
+    "records_in_suspected_groups": 4,
+    "singletons": 38,
+    "output_records": 81,
+    "reduction_ratio": 0.3955,
+    "merge_pairs": 63,
+    "suspect_pairs": 5,
+    "candidate_pairs": 5573,
+    "total_possible_pairs": 8911,
+    "blocking_ratio": 0.3746,
+    "pair_rules": {
+      "arxiv_exact": 14,
+      "conflicting_doi": 4,
+      "doi_exact": 47,
+      "title_year_author": 2,
+      "year_gap": 1
+    },
+    "group_rules": {
+      "arxiv_exact": 6,
+      "conflicting_doi": 1,
+      "doi_exact": 40,
+      "title_year_author": 1
+    },
+    "quality_flags": {
+      "missing_identifier": 2,
+      "missing_venue": 21
+    },
+    "positive_pairs_total": 62,
+    "positive_pairs_merged": 61,
+    "positive_pairs_blocked": [
+      {
+        "pair": [
+          "crossref-ca98d08bab",
+          "openalex-83c5d86e0e"
+        ],
+        "kind": "doi",
+        "value": "10.1016/b978-0-323-95502-7.00039-7",
+        "sources": [
+          "crossref",
+          "openalex"
+        ],
+        "titles": [
+          "Intelligent Agents and Environment",
+          "Intelligent Agents and Environment"
+        ]
+      }
+    ],
+    "positive_pairs_missed": [],
+    "positive_recall": 0.9839,
+    "positive_pairs_eligible": 61,
+    "positive_recall_eligible": 1.0,
+    "negative_pairs_total": 4,
+    "false_merges": [],
+    "multi_publisher_doi_groups": [],
+    "multi_source_outputs": 43,
+    "records_with_conflicts": 43,
+    "conflict_fields": {
+      "language": 1,
+      "record_type": 30,
+      "title": 3,
+      "url": 13,
+      "venue": 21,
+      "year": 6
+    },
+    "merged_group_of": {
+      "arxiv-1d5d2fafa3": "G-1d5d2fafa3",
+      "arxiv-25c9949679": "G-1d5d2fafa3",
+      "openalex-bfec5dbc90": "G-1d5d2fafa3",
+      "arxiv-b61f88f231": "G-b61f88f231",
+      "arxiv-cceb294511": "G-b61f88f231",
+      "crossref-a8d448a9f9": "G-b61f88f231",
+      "openalex-a3fac443d1": "G-b61f88f231",
+      "arxiv-16e8fbb8c0": "G-8c93901528",
+      "crossref-8c93901528": "G-8c93901528",
+      "openalex-edcaa89a59": "G-8c93901528",
+      "arxiv-5afb94a2b2": "G-5afb94a2b2",
+      "arxiv-64d2b886e0": "G-5afb94a2b2",
+      "openalex-503ff0207b": "G-5afb94a2b2",
+      "arxiv-3930182fcc": "G-3930182fcc",
+      "arxiv-75f1bb6039": "G-3930182fcc",
+      "openalex-7db759d345": "G-3930182fcc",
+      "arxiv-d36a371ece": "G-d36a371ece",
+      "arxiv-e1f0875e35": "G-d36a371ece",
+      "crossref-a9765fb968": "G-d36a371ece",
+      "openalex-66ccb9424a": "G-d36a371ece",
+      "arxiv-428bc79ae8": "G-78f34a81b1",
+      "crossref-78f34a81b1": "G-78f34a81b1",
+      "openalex-53908864f3": "G-78f34a81b1",
+      "crossref-fa1006f63c": "G-fa1006f63c",
+      "openalex-198e75205b": "G-fa1006f63c",
+      "crossref-bf0e6ebb75": "G-bf0e6ebb75",
+      "openalex-50319ad704": "G-bf0e6ebb75",
+      "crossref-1687a55e86": "G-1687a55e86",
+      "openalex-5b655de1b7": "G-1687a55e86",
+      "crossref-85455cea84": "G-85455cea84",
+      "openalex-13ca451842": "G-85455cea84",
+      "crossref-4cb5d07384": "G-4cb5d07384",
+      "openalex-b5f53b5ae6": "G-4cb5d07384",
+      "crossref-6b0752468d": "G-6b0752468d",
+      "openalex-ebe4a7c1f2": "G-6b0752468d",
+      "crossref-a37d01f68c": "G-a37d01f68c",
+      "openalex-4430796f3c": "G-a37d01f68c",
+      "crossref-b1b3ff87d0": "G-b1b3ff87d0",
+      "openalex-acccd0bec3": "G-b1b3ff87d0",
+      "crossref-d8abe37d2f": "G-d8abe37d2f",
+      "openalex-100cddfef2": "G-d8abe37d2f",
+      "crossref-17cfc36de0": "G-17cfc36de0",
+      "openalex-87de03fcc7": "G-17cfc36de0",
+      "crossref-f51176042a": "G-f51176042a",
+      "openalex-49f57995f7": "G-f51176042a",
+      "crossref-27209a86a9": "G-27209a86a9",
+      "openalex-fcba2e4e19": "G-27209a86a9",
+      "crossref-d1c95a9d6d": "G-d1c95a9d6d",
+      "openalex-1f31aa3c46": "G-d1c95a9d6d",
+      "crossref-b39a69c5a6": "G-b39a69c5a6",
+      "openalex-11b2d5da93": "G-b39a69c5a6",
+      "crossref-ceb18bdaa1": "G-ceb18bdaa1",
+      "openalex-ef9af1963e": "G-ceb18bdaa1",
+      "crossref-17de462ff8": "G-17de462ff8",
+      "openalex-dd6f0dcd7b": "G-17de462ff8",
+      "crossref-735d4d478f": "G-735d4d478f",
+      "openalex-4f39d6c6ba": "G-735d4d478f",
+      "crossref-1ab5b7b741": "G-1ab5b7b741",
+      "openalex-610a826b75": "G-1ab5b7b741",
+      "crossref-2a0a8202b8": "G-2a0a8202b8",
+      "openalex-964f9654f5": "G-2a0a8202b8",
+      "crossref-896d97189c": "G-896d97189c",
+      "openalex-1832a5e055": "G-896d97189c",
+      "crossref-8f219b95ca": "G-8f219b95ca",
+      "openalex-c5f33abc34": "G-8f219b95ca",
+      "crossref-ba206e5303": "G-ba206e5303",
+      "crossref-bceb758962": "G-ba206e5303",
+      "openalex-e1bde186dd": "G-ba206e5303",
+      "crossref-1485f51a6d": "G-1485f51a6d",
+      "openalex-b3d454c2ac": "G-1485f51a6d",
+      "crossref-f30c027461": "G-f30c027461",
+      "openalex-a7d1696adb": "G-f30c027461",
+      "crossref-f9808ef811": "G-f9808ef811",
+      "openalex-19edc5f7c0": "G-f9808ef811",
+      "crossref-a35ce4e7fa": "G-a35ce4e7fa",
+      "openalex-8ddcd596f9": "G-a35ce4e7fa",
+      "crossref-40dedd2886": "G-40dedd2886",
+      "openalex-e6cd1d6b32": "G-40dedd2886",
+      "crossref-cff02a54fe": "G-cff02a54fe",
+      "openalex-4d147d8d7a": "G-cff02a54fe",
+      "crossref-99c3de49a4": "G-99c3de49a4",
+      "openalex-72a7c123e1": "G-99c3de49a4",
+      "crossref-fef7d47c1e": "G-fef7d47c1e",
+      "openalex-2bfe7896b6": "G-fef7d47c1e",
+      "crossref-3114b13c67": "G-3114b13c67",
+      "openalex-24f87630d3": "G-3114b13c67",
+      "crossref-0ca8cd74e0": "G-0ca8cd74e0",
+      "openalex-e049111aa3": "G-0ca8cd74e0",
+      "crossref-b650b5ee66": "G-b650b5ee66",
+      "openalex-cc31cba4d3": "G-b650b5ee66",
+      "crossref-dcc4c10edf": "G-dcc4c10edf",
+      "openalex-1a31433bbb": "G-dcc4c10edf",
+      "crossref-b808c561d4": "G-b808c561d4",
+      "openalex-d2645bfa86": "G-b808c561d4",
+      "crossref-1a1df52a39": "G-1a1df52a39",
+      "openalex-fd2325bc75": "G-1a1df52a39"
+    },
+    "output_of": {
+      "arxiv-c4257bef8c": "M-20721a6033",
+      "crossref-02d7561b79": "M-c832a046de",
+      "openalex-a3fac443d1": "M-1b5b6bedc6",
+      "arxiv-cceb294511": "M-1b5b6bedc6",
+      "arxiv-b61f88f231": "M-1b5b6bedc6",
+      "crossref-a8d448a9f9": "M-1b5b6bedc6",
+      "crossref-f3d14b4209": "M-6319b04226",
+      "arxiv-465c69e1db": "M-ef947235c1",
+      "arxiv-7292aa69c3": "M-bdba997c6f",
+      "arxiv-7f47b008a3": "M-f6dfd74c67",
+      "crossref-f9808ef811": "M-5e0a819ccb",
+      "openalex-19edc5f7c0": "M-5e0a819ccb",
+      "crossref-f30c027461": "M-5499f4bd76",
+      "openalex-a7d1696adb": "M-5499f4bd76",
+      "crossref-bc5505c780": "M-c6e170f10a",
+      "crossref-8f219b95ca": "M-a307fb92ba",
+      "openalex-c5f33abc34": "M-a307fb92ba",
+      "crossref-f51176042a": "M-f9972be7f1",
+      "openalex-49f57995f7": "M-f9972be7f1",
+      "openalex-edcaa89a59": "M-f73edd115d",
+      "crossref-8c93901528": "M-f73edd115d",
+      "arxiv-16e8fbb8c0": "M-f73edd115d",
+      "openalex-81dfedb6e3": "M-dec258ab8c",
+      "crossref-abd92a3bd8": "M-f3026cee86",
+      "crossref-bceb758962": "M-a40ea018e5",
+      "crossref-ba206e5303": "M-a40ea018e5",
+      "openalex-e1bde186dd": "M-a40ea018e5",
+      "arxiv-3cd7a3f895": "M-d567456629",
+      "crossref-0ca8cd74e0": "M-ef96b9c2be",
+      "openalex-e049111aa3": "M-ef96b9c2be",
+      "crossref-3114b13c67": "M-8cc52f1802",
+      "openalex-24f87630d3": "M-8cc52f1802",
+      "crossref-8b4626b3e6": "M-e31e955c53",
+      "crossref-1485f51a6d": "M-3416fb0466",
+      "openalex-b3d454c2ac": "M-3416fb0466",
+      "crossref-b1b3ff87d0": "M-5ec052690a",
+      "openalex-acccd0bec3": "M-5ec052690a",
+      "crossref-1a1df52a39": "M-347b77464d",
+      "openalex-fd2325bc75": "M-347b77464d",
+      "openalex-7471207b17": "M-d0bf70493e",
+      "crossref-78e70f62d8": "M-e5f88502e0",
+      "crossref-27209a86a9": "M-44f1df3428",
+      "openalex-fcba2e4e19": "M-44f1df3428",
+      "crossref-ca98d08bab": "M-b604d87866",
+      "crossref-fefc992455": "M-e075f7853f",
+      "crossref-735d4d478f": "M-a62922c474",
+      "openalex-4f39d6c6ba": "M-a62922c474",
+      "arxiv-3b0adf0915": "M-c74601fd56",
+      "crossref-17f5f85445": "M-f2ffb9b8bc",
+      "crossref-1687a55e86": "M-aaf30374d8",
+      "openalex-5b655de1b7": "M-aaf30374d8",
+      "crossref-b0da62ffcf": "M-d908eb7d9a",
+      "crossref-22604d1efb": "M-c70705dd8e",
+      "arxiv-d250ed7f47": "M-8d83afcf03",
+      "crossref-896d97189c": "M-4fb3512d51",
+      "openalex-1832a5e055": "M-4fb3512d51",
+      "crossref-897f8bbddf": "M-60bc75bce6",
+      "arxiv-51555850ff": "M-5875cfdf66",
+      "crossref-2a0a8202b8": "M-b94f9c9b60",
+      "openalex-964f9654f5": "M-b94f9c9b60",
+      "openalex-7db759d345": "M-95b45e6bee",
+      "arxiv-75f1bb6039": "M-95b45e6bee",
+      "arxiv-3930182fcc": "M-95b45e6bee",
+      "openalex-503ff0207b": "M-15c1eee2c9",
+      "arxiv-64d2b886e0": "M-15c1eee2c9",
+      "arxiv-5afb94a2b2": "M-15c1eee2c9",
+      "openalex-cf1c7a8d66": "M-25936d424d",
+      "arxiv-4ebdc7f820": "M-6e84b43f2a",
+      "openalex-53908864f3": "M-63cdef8712",
+      "crossref-78f34a81b1": "M-63cdef8712",
+      "arxiv-428bc79ae8": "M-63cdef8712",
+      "crossref-fef7d47c1e": "M-40e2db440f",
+      "openalex-2bfe7896b6": "M-40e2db440f",
+      "openalex-66ccb9424a": "M-344efeaf84",
+      "crossref-a9765fb968": "M-344efeaf84",
+      "arxiv-e1f0875e35": "M-344efeaf84",
+      "arxiv-d36a371ece": "M-344efeaf84",
+      "arxiv-71a551bda5": "M-3574bea16f",
+      "crossref-3d60d83607": "M-5f3d0c7b16",
+      "crossref-d1c95a9d6d": "M-8f78864eae",
+      "openalex-1f31aa3c46": "M-8f78864eae",
+      "crossref-bf0e6ebb75": "M-75201ec5f7",
+      "openalex-50319ad704": "M-75201ec5f7",
+      "crossref-b39a69c5a6": "M-bcfe40e9e2",
+      "openalex-11b2d5da93": "M-bcfe40e9e2",
+      "arxiv-02264fa49f": "M-590c14fcd1",
+      "arxiv-33e59a3ecd": "M-827f80a2a8",
+      "crossref-fa1006f63c": "M-bfb903452c",
+      "openalex-198e75205b": "M-bfb903452c",
+      "openalex-3b5797f52e": "M-54e1f8ee7a",
+      "crossref-99c3de49a4": "M-2d1ecb69ff",
+      "openalex-72a7c123e1": "M-2d1ecb69ff",
+      "crossref-17cfc36de0": "M-9c4a4c1dce",
+      "openalex-87de03fcc7": "M-9c4a4c1dce",
+      "openalex-bfec5dbc90": "M-1ca782a7f8",
+      "arxiv-25c9949679": "M-1ca782a7f8",
+      "arxiv-1d5d2fafa3": "M-1ca782a7f8",
+      "crossref-dcc4c10edf": "M-d7d11edeaa",
+      "openalex-1a31433bbb": "M-d7d11edeaa",
+      "crossref-ee07f1abd1": "M-06f5ff5059",
+      "crossref-5193ec271b": "M-72f76faf83",
+      "crossref-3bca15abfd": "M-1266f52b59",
+      "crossref-a35ce4e7fa": "M-d0c2433b91",
+      "openalex-8ddcd596f9": "M-d0c2433b91",
+      "openalex-073a3c2a59": "M-d913f81ef1",
+      "crossref-9a17c90809": "M-dfb64c18e1",
+      "crossref-b650b5ee66": "M-458f036a6d",
+      "openalex-cc31cba4d3": "M-458f036a6d",
+      "crossref-ceb18bdaa1": "M-5a66125c42",
+      "openalex-ef9af1963e": "M-5a66125c42",
+      "crossref-a37d01f68c": "M-9c0ab6bf0f",
+      "openalex-4430796f3c": "M-9c0ab6bf0f",
+      "crossref-1ab5b7b741": "M-ab6514a52d",
+      "openalex-610a826b75": "M-ab6514a52d",
+      "crossref-6b0752468d": "M-c2a476403a",
+      "openalex-ebe4a7c1f2": "M-c2a476403a",
+      "crossref-17de462ff8": "M-93563bd3b6",
+      "openalex-dd6f0dcd7b": "M-93563bd3b6",
+      "crossref-cff02a54fe": "M-77266727c5",
+      "openalex-4d147d8d7a": "M-77266727c5",
+      "arxiv-e66905fb61": "M-2d501be895",
+      "crossref-4cb5d07384": "M-ad36c0a060",
+      "openalex-b5f53b5ae6": "M-ad36c0a060",
+      "crossref-40dedd2886": "M-12fb495934",
+      "openalex-e6cd1d6b32": "M-12fb495934",
+      "crossref-85455cea84": "M-fc01495702",
+      "openalex-13ca451842": "M-fc01495702",
+      "arxiv-fe826b0c89": "M-3c4371543a",
+      "openalex-654f19c661": "M-226aecf8e8",
+      "crossref-d8abe37d2f": "M-a5bcb1d029",
+      "openalex-100cddfef2": "M-a5bcb1d029",
+      "crossref-b808c561d4": "M-cb55279b21",
+      "openalex-d2645bfa86": "M-cb55279b21",
+      "arxiv-58ba15ad4b": "M-4d0d790c8d"
+    }
+  },
+  "manual_review": {
+    "merged_groups_labeled": 43,
+    "merged_groups_unlabeled": [],
+    "merged_groups_wrong": [],
+    "merged_groups_correct": 43,
+    "merged_rows": [
+      {
+        "group_id": "G-1d5d2fafa3",
+        "verdict": "duplicate",
+        "members": 3,
+        "rules": [
+          "arxiv_exact"
+        ],
+        "reason": "两条 arXiv 记录与一条 OpenAlex 记录同为 arXiv 2306.10225，题名与三位作者一致；OpenAlex 记录的 DOI 10.48550/arxiv.2306.10225 即该预印本 DOI"
+      },
+      {
+        "group_id": "G-b61f88f231",
+        "verdict": "duplicate",
+        "members": 4,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "四条记录 DOI 均为 10.1007/s11432-026-5026-5，其中两条 arXiv 记录带 arXiv 2406.07089；题名与作者一致，年份差异来自预印本与正式刊出时间"
+      },
+      {
+        "group_id": "G-8c93901528",
+        "verdict": "duplicate",
+        "members": 3,
+        "rules": [
+          "arxiv_exact",
+          "doi_exact"
+        ],
+        "reason": "arXiv 2401.03428 预印本与 WIREs 综述（DOI 10.1002/widm.70111）为同一作品的预印本与正式版，OpenAlex 记录同时带 arXiv ID 与出版方 DOI，构成连接证据"
+      },
+      {
+        "group_id": "G-5afb94a2b2",
+        "verdict": "duplicate",
+        "members": 3,
+        "rules": [
+          "arxiv_exact"
+        ],
+        "reason": "两条 arXiv 记录与一条 OpenAlex 记录同为 arXiv 2402.06694，作者与题名一致"
+      },
+      {
+        "group_id": "G-3930182fcc",
+        "verdict": "duplicate",
+        "members": 3,
+        "rules": [
+          "arxiv_exact"
+        ],
+        "reason": "两条 arXiv 记录与一条 OpenAlex 记录同为 arXiv 2310.01557，题名与作者一致；OpenAlex 年份 2024 为索引年份差异"
+      },
+      {
+        "group_id": "G-d36a371ece",
+        "verdict": "duplicate",
+        "members": 4,
+        "rules": [
+          "arxiv_exact",
+          "doi_exact",
+          "title_year_author"
+        ],
+        "reason": "arXiv 2404.13244 与 IJCAI 2024 论文（DOI 10.24963/ijcai.2024/912）为同一作品，题名、作者与年份一致"
+      },
+      {
+        "group_id": "G-78f34a81b1",
+        "verdict": "duplicate",
+        "members": 3,
+        "rules": [
+          "arxiv_exact",
+          "doi_exact"
+        ],
+        "reason": "arXiv 2312.06677 预印本与 KDD 2024 论文（DOI 10.1145/3637528.3671646）作者完全相同，OpenAlex 记录同时带 arXiv ID 与出版方 DOI；两版题名不同，属于版本差异"
+      },
+      {
+        "group_id": "G-fa1006f63c",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "Crossref 与 OpenAlex 记录 DOI 同为 10.3390/fi15060196，题名、作者与年份一致"
+      },
+      {
+        "group_id": "G-bf0e6ebb75",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.7759/cureus.64115，题名与三位作者一致"
+      },
+      {
+        "group_id": "G-1687a55e86",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.1063/5.0271341，单作者一致"
+      },
+      {
+        "group_id": "G-85455cea84",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.1007/978-3-030-87687-6_10，题名与作者一致；OpenAlex 作者姓名带附加姓氏，属姓名写法差异"
+      },
+      {
+        "group_id": "G-4cb5d07384",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.29304/jqcm.2021.13.2.816，题名与作者一致"
+      },
+      {
+        "group_id": "G-6b0752468d",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.1093/oso/9780192845290.003.0013，单作者一致"
+      },
+      {
+        "group_id": "G-a37d01f68c",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.1007/978-3-030-96627-0_26，题名与作者一致"
+      },
+      {
+        "group_id": "G-b1b3ff87d0",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.1016/j.artint.2025.104421；OpenAlex 记录多一位作者，Crossref 记录作者数较少，属元数据完整度差异"
+      },
+      {
+        "group_id": "G-d8abe37d2f",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.24963/ijcai.2021/691，单作者一致"
+      },
+      {
+        "group_id": "G-17cfc36de0",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.1201/b23322-4，题名与单作者一致；该组与另一同名作品分属不同 DOI，未被合并"
+      },
+      {
+        "group_id": "G-f51176042a",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.1080/00140139.2026.2618599，题名与作者一致"
+      },
+      {
+        "group_id": "G-27209a86a9",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.4018/979-8-3693-7793-2.ch007，题名与作者一致"
+      },
+      {
+        "group_id": "G-d1c95a9d6d",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.1111/bjop.12740，题名与作者一致"
+      },
+      {
+        "group_id": "G-b39a69c5a6",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.1201/9781003499466-2，单作者一致"
+      },
+      {
+        "group_id": "G-ceb18bdaa1",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.1016/b978-0-12-822952-1.00016-4，题名与作者一致；与 G-17cfc36de0 题名相同但 DOI 不同，系统保持分离"
+      },
+      {
+        "group_id": "G-17de462ff8",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.11114/ijsss.v10i6.5731，单作者一致"
+      },
+      {
+        "group_id": "G-735d4d478f",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.58532/nbennurgodpsw11n1，题名与作者一致"
+      },
+      {
+        "group_id": "G-1ab5b7b741",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.1145/3590837.3590868；OpenAlex 记录把姓名缩写补全为全名，属写法差异"
+      },
+      {
+        "group_id": "G-2a0a8202b8",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.4324/9781003320852-16；Crossref 记为 Zihao, Zhang，OpenAlex 记为 Zhang Zihao，指向同一人"
+      },
+      {
+        "group_id": "G-896d97189c",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.58532/nbennurgodpsw4n1，题名与作者一致"
+      },
+      {
+        "group_id": "G-8f219b95ca",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.1007/978-3-032-04845-5_10，题名与作者一致"
+      },
+      {
+        "group_id": "G-ba206e5303",
+        "verdict": "duplicate",
+        "members": 3,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "两条 Crossref 记录与一条 OpenAlex 记录 DOI 同为 10.1007/978-3-032-21408-9_4，题名与单作者一致"
+      },
+      {
+        "group_id": "G-1485f51a6d",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.63677/jqlap.2025.186700；OpenAlex 记录作者姓名做了缩写归并，题名一致"
+      },
+      {
+        "group_id": "G-f30c027461",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.1201/9781042001064-202；Crossref 记为 Z Chen 等缩写，OpenAlex 记为 Z Chen 与 Yi Rui，题名一致"
+      },
+      {
+        "group_id": "G-f9808ef811",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.54596/2958-0048-2025-4-182-194，单作者一致"
+      },
+      {
+        "group_id": "G-a35ce4e7fa",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.20944/preprints202211.0450.v2，题名与作者一致；年份差来自在线发表与索引时间"
+      },
+      {
+        "group_id": "G-40dedd2886",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.3390/math9010103，题名与作者一致"
+      },
+      {
+        "group_id": "G-cff02a54fe",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.1049/icp.2022.0400；OpenAlex 记录补全了作者全名，题名一致"
+      },
+      {
+        "group_id": "G-99c3de49a4",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.3390/app13021163，题名与作者一致"
+      },
+      {
+        "group_id": "G-fef7d47c1e",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.1201/9781032628431-9，题名与作者一致"
+      },
+      {
+        "group_id": "G-3114b13c67",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.62019/abbdm.v5i1.298；Crossref 第二作者只有单名，OpenAlex 同样只有单名，题名一致"
+      },
+      {
+        "group_id": "G-0ca8cd74e0",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.1109/jbhi.2024.3464555，题名与作者一致；年份差来自在线发表与卷期年份"
+      },
+      {
+        "group_id": "G-b650b5ee66",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.1016/j.ijhcs.2022.102922，题名与作者一致"
+      },
+      {
+        "group_id": "G-dcc4c10edf",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.1109/icccnt56998.2023.10307140，题名与作者一致"
+      },
+      {
+        "group_id": "G-b808c561d4",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.1016/j.cirp.2021.04.049，题名与作者一致"
+      },
+      {
+        "group_id": "G-1a1df52a39",
+        "verdict": "duplicate",
+        "members": 2,
+        "rules": [
+          "doi_exact"
+        ],
+        "reason": "DOI 同为 10.1007/978-3-032-02675-0_10，题名与作者一致"
+      }
+    ],
+    "suspected_rows": [
+      {
+        "group_id": "S-17cfc36de0",
+        "verdict": "not_duplicate",
+        "members": 4,
+        "rules": [
+          "conflicting_doi"
+        ],
+        "reason": "四条记录题名归一化后都是 intelligent agents，但分属两部作品：O'Callaghan 的 10.1201/b23322-4（2023）与 Cannataro 等的 10.1016/b978-0-12-822952-1.00016-4（2022），作者完全不同；系统按 DOI 冲突降级为疑似重复并保留人工确认入口，未发生误合并"
+      }
+    ],
+    "suspected_groups_unlabeled": []
+  },
+  "ablation": {
+    "edges_used": 67,
+    "components": 42,
+    "largest_component": 4,
+    "false_merges": [
+      [
+        "crossref-17cfc36de0",
+        "crossref-ceb18bdaa1"
+      ],
+      [
+        "crossref-17cfc36de0",
+        "openalex-ef9af1963e"
+      ],
+      [
+        "crossref-ceb18bdaa1",
+        "openalex-87de03fcc7"
+      ],
+      [
+        "openalex-87de03fcc7",
+        "openalex-ef9af1963e"
+      ]
+    ]
+  },
+  "sensitivity": [
+    {
+      "title_similarity_threshold": 0.8,
+      "max_year_gap": 0,
+      "merge_pairs": 63,
+      "suspect_pairs": 5,
+      "merged_groups": 43,
+      "suspected_groups": 1,
+      "output_records": 81,
+      "reduction_ratio": 0.3955,
+      "positive_recall": 0.9839,
+      "false_merges": [],
+      "multi_publisher_doi_groups": []
+    },
+    {
+      "title_similarity_threshold": 0.8,
+      "max_year_gap": 1,
+      "merge_pairs": 63,
+      "suspect_pairs": 5,
+      "merged_groups": 43,
+      "suspected_groups": 1,
+      "output_records": 81,
+      "reduction_ratio": 0.3955,
+      "positive_recall": 0.9839,
+      "false_merges": [],
+      "multi_publisher_doi_groups": []
+    },
+    {
+      "title_similarity_threshold": 0.8,
+      "max_year_gap": 2,
+      "merge_pairs": 64,
+      "suspect_pairs": 4,
+      "merged_groups": 43,
+      "suspected_groups": 1,
+      "output_records": 81,
+      "reduction_ratio": 0.3955,
+      "positive_recall": 0.9839,
+      "false_merges": [],
+      "multi_publisher_doi_groups": []
+    },
+    {
+      "title_similarity_threshold": 0.85,
+      "max_year_gap": 0,
+      "merge_pairs": 63,
+      "suspect_pairs": 5,
+      "merged_groups": 43,
+      "suspected_groups": 1,
+      "output_records": 81,
+      "reduction_ratio": 0.3955,
+      "positive_recall": 0.9839,
+      "false_merges": [],
+      "multi_publisher_doi_groups": []
+    },
+    {
+      "title_similarity_threshold": 0.85,
+      "max_year_gap": 1,
+      "merge_pairs": 63,
+      "suspect_pairs": 5,
+      "merged_groups": 43,
+      "suspected_groups": 1,
+      "output_records": 81,
+      "reduction_ratio": 0.3955,
+      "positive_recall": 0.9839,
+      "false_merges": [],
+      "multi_publisher_doi_groups": []
+    },
+    {
+      "title_similarity_threshold": 0.85,
+      "max_year_gap": 2,
+      "merge_pairs": 64,
+      "suspect_pairs": 4,
+      "merged_groups": 43,
+      "suspected_groups": 1,
+      "output_records": 81,
+      "reduction_ratio": 0.3955,
+      "positive_recall": 0.9839,
+      "false_merges": [],
+      "multi_publisher_doi_groups": []
+    },
+    {
+      "title_similarity_threshold": 0.9,
+      "max_year_gap": 0,
+      "merge_pairs": 63,
+      "suspect_pairs": 5,
+      "merged_groups": 43,
+      "suspected_groups": 1,
+      "output_records": 81,
+      "reduction_ratio": 0.3955,
+      "positive_recall": 0.9839,
+      "false_merges": [],
+      "multi_publisher_doi_groups": []
+    },
+    {
+      "title_similarity_threshold": 0.9,
+      "max_year_gap": 1,
+      "merge_pairs": 63,
+      "suspect_pairs": 5,
+      "merged_groups": 43,
+      "suspected_groups": 1,
+      "output_records": 81,
+      "reduction_ratio": 0.3955,
+      "positive_recall": 0.9839,
+      "false_merges": [],
+      "multi_publisher_doi_groups": []
+    },
+    {
+      "title_similarity_threshold": 0.9,
+      "max_year_gap": 2,
+      "merge_pairs": 64,
+      "suspect_pairs": 4,
+      "merged_groups": 43,
+      "suspected_groups": 1,
+      "output_records": 81,
+      "reduction_ratio": 0.3955,
+      "positive_recall": 0.9839,
+      "false_merges": [],
+      "multi_publisher_doi_groups": []
+    },
+    {
+      "title_similarity_threshold": 0.95,
+      "max_year_gap": 0,
+      "merge_pairs": 63,
+      "suspect_pairs": 5,
+      "merged_groups": 43,
+      "suspected_groups": 1,
+      "output_records": 81,
+      "reduction_ratio": 0.3955,
+      "positive_recall": 0.9839,
+      "false_merges": [],
+      "multi_publisher_doi_groups": []
+    },
+    {
+      "title_similarity_threshold": 0.95,
+      "max_year_gap": 1,
+      "merge_pairs": 63,
+      "suspect_pairs": 5,
+      "merged_groups": 43,
+      "suspected_groups": 1,
+      "output_records": 81,
+      "reduction_ratio": 0.3955,
+      "positive_recall": 0.9839,
+      "false_merges": [],
+      "multi_publisher_doi_groups": []
+    },
+    {
+      "title_similarity_threshold": 0.95,
+      "max_year_gap": 2,
+      "merge_pairs": 64,
+      "suspect_pairs": 4,
+      "merged_groups": 43,
+      "suspected_groups": 1,
+      "output_records": 81,
+      "reduction_ratio": 0.3955,
+      "positive_recall": 0.9839,
+      "false_merges": [],
+      "multi_publisher_doi_groups": []
+    }
+  ],
+  "filtered_records": [
+    {
+      "record_id": "crossref-9fa50c6ae9",
+      "source": "crossref",
+      "title": "2023 22nd IEEE/WIC International Conference on Web Intelligence and Intelligent Agent Technology WI-IAT 2023",
+      "record_type": "proceedings-article",
+      "reasons": [
+        "front_matter"
+      ]
+    },
+    {
+      "record_id": "crossref-c4b29aade0",
+      "source": "crossref",
+      "title": "2023 22nd IEEE/WIC International Conference on Web Intelligence and Intelligent Agent Technology WI-IAT 2023",
+      "record_type": "proceedings-article",
+      "reasons": [
+        "front_matter"
+      ]
+    },
+    {
+      "record_id": "crossref-b2b530a53d",
+      "source": "crossref",
+      "title": "2026 International Conference on Large Models and Intelligent Agent Technologies (LMIAT)",
+      "record_type": "proceedings",
+      "reasons": [
+        "non_research_type"
+      ]
+    },
+    {
+      "record_id": "openalex-83c5d86e0e",
+      "source": "openalex",
+      "title": "Intelligent Agents and Environment",
+      "record_type": "reference-entry",
+      "reasons": [
+        "non_research_type"
+      ]
+    }
+  ],
+  "pytest": {
+    "returncode": 0,
+    "summary": "86 passed, 1 warning in 10.36s",
+    "passed": true
+  },
+  "api_smoke": [
+    {
+      "name": "GET /api/health",
+      "status": 200,
+      "expected": 200,
+      "ok": true
+    },
+    {
+      "name": "GET /api/datasets",
+      "status": 200,
+      "expected": 200,
+      "ok": true
+    },
+    {
+      "name": "POST /api/analyze（内置数据集）",
+      "status": 200,
+      "expected": 200,
+      "ok": true
+    },
+    {
+      "name": "GET /api/export/{id}/json",
+      "status": 200,
+      "expected": 200,
+      "ok": true
+    },
+    {
+      "name": "GET /api/export/{id}/groups",
+      "status": 200,
+      "expected": 200,
+      "ok": true
+    },
+    {
+      "name": "GET /api/export/{id}/markdown",
+      "status": 200,
+      "expected": 200,
+      "ok": true
+    },
+    {
+      "name": "GET /api/export/{id}/pdf（不支持的格式）",
+      "status": 422,
+      "expected": 422,
+      "ok": true
+    },
+    {
+      "name": "GET /api/export/不存在/json",
+      "status": 404,
+      "expected": 404,
+      "ok": true
+    },
+    {
+      "name": "POST /api/analyze（未知参数）",
+      "status": 422,
+      "expected": 422,
+      "ok": true
+    },
+    {
+      "name": "POST /api/analyze（参数越界）",
+      "status": 422,
+      "expected": 422,
+      "ok": true
+    },
+    {
+      "name": "POST /api/analyze（空文本）",
+      "status": 422,
+      "expected": 422,
+      "ok": true
+    },
+    {
+      "name": "GET /（前端页面）",
+      "status": 200,
+      "expected": 200,
+      "ok": true
+    }
+  ],
+  "runtime": {
+    "rounds": 5,
+    "median_ms": 1478.89,
+    "min_ms": 1440.12,
+    "max_ms": 1559.52
+  },
+  "boundary_demo": [
+    {
+      "name": "题名一致、作者有交集、年份差 1",
+      "features": {
+        "title_equal": true,
+        "title_jaccard": 1.0,
+        "title_sequence_ratio": 1.0,
+        "year_gap": 1,
+        "doi_conflict": false,
+        "numeric_conflict": false,
+        "author_overlap": 2
+      },
+      "outcomes": [
+        {
+          "threshold": 0.8,
+          "year_gap": 0,
+          "decision": "suspect",
+          "rule": "year_gap"
+        },
+        {
+          "threshold": 0.85,
+          "year_gap": 1,
+          "decision": "merge",
+          "rule": "title_year_author"
+        },
+        {
+          "threshold": 0.95,
+          "year_gap": 2,
+          "decision": "merge",
+          "rule": "title_year_author"
+        }
+      ]
+    },
+    {
+      "name": "题名高度相似但不完全一致",
+      "features": {
+        "title_equal": false,
+        "title_jaccard": 0.8,
+        "title_sequence_ratio": 0.912,
+        "year_gap": 0,
+        "doi_conflict": false,
+        "numeric_conflict": false,
+        "author_overlap": 2
+      },
+      "outcomes": [
+        {
+          "threshold": 0.8,
+          "year_gap": 0,
+          "decision": "suspect",
+          "rule": "title_similar"
+        },
+        {
+          "threshold": 0.85,
+          "year_gap": 1,
+          "decision": "none",
+          "rule": "no_match"
+        },
+        {
+          "threshold": 0.95,
+          "year_gap": 2,
+          "decision": "none",
+          "rule": "no_match"
+        }
+      ]
+    },
+    {
+      "name": "题名一致但出版方 DOI 冲突",
+      "features": {
+        "title_equal": true,
+        "title_jaccard": 1.0,
+        "title_sequence_ratio": 1.0,
+        "year_gap": 1,
+        "doi_conflict": true,
+        "numeric_conflict": false,
+        "author_overlap": 0
+      },
+      "outcomes": [
+        {
+          "threshold": 0.8,
+          "year_gap": 0,
+          "decision": "suspect",
+          "rule": "conflicting_doi"
+        },
+        {
+          "threshold": 0.85,
+          "year_gap": 1,
+          "decision": "suspect",
+          "rule": "conflicting_doi"
+        },
+        {
+          "threshold": 0.95,
+          "year_gap": 2,
+          "decision": "suspect",
+          "rule": "conflicting_doi"
+        }
+      ]
+    },
+    {
+      "name": "题名数字标记冲突（分卷）",
+      "features": {
+        "title_equal": false,
+        "title_jaccard": 0.7778,
+        "title_sequence_ratio": 0.9762,
+        "year_gap": 0,
+        "doi_conflict": false,
+        "numeric_conflict": true,
+        "author_overlap": 1
+      },
+      "outcomes": [
+        {
+          "threshold": 0.8,
+          "year_gap": 0,
+          "decision": "suspect",
+          "rule": "numeric_conflict"
+        },
+        {
+          "threshold": 0.85,
+          "year_gap": 1,
+          "decision": "suspect",
+          "rule": "numeric_conflict"
+        },
+        {
+          "threshold": 0.95,
+          "year_gap": 2,
+          "decision": "suspect",
+          "rule": "numeric_conflict"
+        }
+      ]
+    },
+    {
+      "name": "题名一致但没有作者证据",
+      "features": {
+        "title_equal": true,
+        "title_jaccard": 1.0,
+        "title_sequence_ratio": 1.0,
+        "year_gap": 0,
+        "doi_conflict": false,
+        "numeric_conflict": false,
+        "author_overlap": 0
+      },
+      "outcomes": [
+        {
+          "threshold": 0.8,
+          "year_gap": 0,
+          "decision": "suspect",
+          "rule": "title_no_author_evidence"
+        },
+        {
+          "threshold": 0.85,
+          "year_gap": 1,
+          "decision": "suspect",
+          "rule": "title_no_author_evidence"
+        },
+        {
+          "threshold": 0.95,
+          "year_gap": 2,
+          "decision": "suspect",
+          "rule": "title_no_author_evidence"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title_zh": "多源文献记录归一化与保守去重系统设计",
+  "title_en": "Design of a Normalization and Conservative Deduplication System for Multi-source Bibliographic Records",
+  "project_name": "LitMerge",
+  "keywords_zh": ["多源文献记录", "记录归一化", "保守去重", "记录链接", "可解释判定"],
+  "keywords_en": [
+    "multi-source bibliographic records",
+    "record normalization",
+    "conservative deduplication",
+    "record linkage",
+    "explainable decision"
+  ],
+  "cover": {
+    "school": "广东工业大学",
+    "category": "专项设计",
+    "college": "（请填写学院全称）",
+    "major": "（请填写专业全称及方向）",
+    "grade_class": "（请填写年级班别）",
+    "student_id": "（请填写教务系统学号）",
+    "student_name": "（请填写姓名）",
+    "advisor": "（请填写指导教师）",
+    "date": "2026 年 12 月"
+  },
+  "note": "封面字段为占位符，提交前须按学院样张逐项填写；蓝色条纹纸与书脊由学院指定打印社制作，文档内无法体现。"
+}

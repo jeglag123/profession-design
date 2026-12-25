@@ -1,0 +1,182 @@
+{
+  "by_source": {
+    "arxiv": 27,
+    "crossref": 61,
+    "openalex": 50
+  },
+  "filter_reasons": {
+    "front_matter": 2,
+    "non_research_type": 2
+  },
+  "pair_rules": {
+    "arxiv_exact": 14,
+    "conflicting_doi": 4,
+    "doi_exact": 47,
+    "title_year_author": 2,
+    "year_gap": 1
+  },
+  "reduction": {
+    "input_records": 138,
+    "kept_records": 134,
+    "output_records": 81,
+    "reduction_ratio": 0.3955
+  },
+  "sensitivity": [
+    {
+      "title_similarity_threshold": 0.8,
+      "max_year_gap": 0,
+      "merge_pairs": 63,
+      "suspect_pairs": 5,
+      "merged_groups": 43,
+      "suspected_groups": 1,
+      "output_records": 81,
+      "reduction_ratio": 0.3955,
+      "positive_recall": 0.9839,
+      "false_merges": [],
+      "multi_publisher_doi_groups": []
+    },
+    {
+      "title_similarity_threshold": 0.8,
+      "max_year_gap": 1,
+      "merge_pairs": 63,
+      "suspect_pairs": 5,
+      "merged_groups": 43,
+      "suspected_groups": 1,
+      "output_records": 81,
+      "reduction_ratio": 0.3955,
+      "positive_recall": 0.9839,
+      "false_merges": [],
+      "multi_publisher_doi_groups": []
+    },
+    {
+      "title_similarity_threshold": 0.8,
+      "max_year_gap": 2,
+      "merge_pairs": 64,
+      "suspect_pairs": 4,
+      "merged_groups": 43,
+      "suspected_groups": 1,
+      "output_records": 81,
+      "reduction_ratio": 0.3955,
+      "positive_recall": 0.9839,
+      "false_merges": [],
+      "multi_publisher_doi_groups": []
+    },
+    {
+      "title_similarity_threshold": 0.85,
+      "max_year_gap": 0,
+      "merge_pairs": 63,
+      "suspect_pairs": 5,
+      "merged_groups": 43,
+      "suspected_groups": 1,
+      "output_records": 81,
+      "reduction_ratio": 0.3955,
+      "positive_recall": 0.9839,
+      "false_merges": [],
+      "multi_publisher_doi_groups": []
+    },
+    {
+      "title_similarity_threshold": 0.85,
+      "max_year_gap": 1,
+      "merge_pairs": 63,
+      "suspect_pairs": 5,
+      "merged_groups": 43,
+      "suspected_groups": 1,
+      "output_records": 81,
+      "reduction_ratio": 0.3955,
+      "positive_recall": 0.9839,
+      "false_merges": [],
+      "multi_publisher_doi_groups": []
+    },
+    {
+      "title_similarity_threshold": 0.85,
+      "max_year_gap": 2,
+      "merge_pairs": 64,
+      "suspect_pairs": 4,
+      "merged_groups": 43,
+      "suspected_groups": 1,
+      "output_records": 81,
+      "reduction_ratio": 0.3955,
+      "positive_recall": 0.9839,
+      "false_merges": [],
+      "multi_publisher_doi_groups": []
+    },
+    {
+      "title_similarity_threshold": 0.9,
+      "max_year_gap": 0,
+      "merge_pairs": 63,
+      "suspect_pairs": 5,
+      "merged_groups": 43,
+      "suspected_groups": 1,
+      "output_records": 81,
+      "reduction_ratio": 0.3955,
+      "positive_recall": 0.9839,
+      "false_merges": [],
+      "multi_publisher_doi_groups": []
+    },
+    {
+      "title_similarity_threshold": 0.9,
+      "max_year_gap": 1,
+      "merge_pairs": 63,
+      "suspect_pairs": 5,
+      "merged_groups": 43,
+      "suspected_groups": 1,
+      "output_records": 81,
+      "reduction_ratio": 0.3955,
+      "positive_recall": 0.9839,
+      "false_merges": [],
+      "multi_publisher_doi_groups": []
+    },
+    {
+      "title_similarity_threshold": 0.9,
+      "max_year_gap": 2,
+      "merge_pairs": 64,
+      "suspect_pairs": 4,
+      "merged_groups": 43,
+      "suspected_groups": 1,
+      "output_records": 81,
+      "reduction_ratio": 0.3955,
+      "positive_recall": 0.9839,
+      "false_merges": [],
+      "multi_publisher_doi_groups": []
+    },
+    {
+      "title_similarity_threshold": 0.95,
+      "max_year_gap": 0,
+      "merge_pairs": 63,
+      "suspect_pairs": 5,
+      "merged_groups": 43,
+      "suspected_groups": 1,
+      "output_records": 81,
+      "reduction_ratio": 0.3955,
+      "positive_recall": 0.9839,
+      "false_merges": [],
+      "multi_publisher_doi_groups": []
+    },
+    {
+      "title_similarity_threshold": 0.95,
+      "max_year_gap": 1,
+      "merge_pairs": 63,
+      "suspect_pairs": 5,
+      "merged_groups": 43,
+      "suspected_groups": 1,
+      "output_records": 81,
+      "reduction_ratio": 0.3955,
+      "positive_recall": 0.9839,
+      "false_merges": [],
+      "multi_publisher_doi_groups": []
+    },
+    {
+      "title_similarity_threshold": 0.95,
+      "max_year_gap": 2,
+      "merge_pairs": 64,
+      "suspect_pairs": 4,
+      "merged_groups": 43,
+      "suspected_groups": 1,
+      "output_records": 81,
+      "reduction_ratio": 0.3955,
+      "positive_recall": 0.9839,
+      "false_merges": [],
+      "multi_publisher_doi_groups": []
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LitMerge · 多源文献记录归一化与去重</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">LM</span>
+        <div>
+          <h1>LitMerge</h1>
+          <p>多源文献记录归一化与保守去重</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span id="status-pill" class="pill">就绪</span>
+        <button id="run-button" class="primary">开始分析</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="panel source-panel">
+        <h2>数据来源</h2>
+        <div class="segmented" role="tablist">
+          <button class="seg active" data-source="builtin" role="tab">内置数据集</button>
+          <button class="seg" data-source="text" role="tab">粘贴或上传</button>
+        </div>
+
+        <div id="source-builtin" class="source-body">
+          <div class="dataset-card" id="dataset-card">
+            <div class="dataset-title">内置真实数据集</div>
+            <div class="dataset-meta" id="dataset-meta">加载中…</div>
+          </div>
+          <p class="hint">
+            数据来自 Crossref、OpenAlex 与 arXiv 的真实响应，抓取后固化在本地，运行过程不联网。
+          </p>
+        </div>
+
+        <div id="source-text" class="source-body hidden">
+          <label class="field-label" for="filename-input">文件名（用于识别格式）</label>
+          <input id="filename-input" class="text-input" value="upload.json" />
+          <label class="field-label" for="file-input">选择文件</label>
+          <input id="file-input" type="file" accept=".json,.xml,.csv,.bib,.txt" />
+          <label class="field-label" for="text-input">或直接粘贴内容</label>
+          <textarea id="text-input" rows="10" placeholder="支持 Crossref / OpenAlex JSON、arXiv Atom XML、CSV 与 BibTeX"></textarea>
+        </div>
+
+        <h2 class="params-title">去重参数</h2>
+        <div class="param-grid">
+          <label>
+            <span>题名相似度阈值</span>
+            <input id="param-similarity" type="number" min="0.5" max="1" step="0.01" value="0.85" />
+          </label>
+          <label>
+            <span>允许年份差</span>
+            <input id="param-year-gap" type="number" min="0" max="5" step="1" value="1" />
+          </label>
+          <label>
+            <span>标识符题名下限</span>
+            <input id="param-floor" type="number" min="0" max="1" step="0.05" value="0.3" />
+          </label>
+        </div>
+        <p class="hint">参数只影响判定边界，不会改变原始记录。</p>
+      </aside>
+
+      <section class="content">
+        <div id="empty-state" class="empty-state">
+          <h2>还没有分析结果</h2>
+          <p>选择数据来源后点击「开始分析」，系统会依次执行归一化、质量门、保守去重与字段合并。</p>
+        </div>
+
+        <div id="result" class="hidden">
+          <div class="stat-grid" id="stat-grid"></div>
+
+          <div class="card">
+            <div class="card-head">
+              <h2>来源分布</h2>
+              <span class="muted" id="source-total"></span>
+            </div>
+            <div id="source-bars" class="bars"></div>
+          </div>
+
+          <div class="card-grid">
+            <div class="card">
+              <div class="card-head"><h2>质量门过滤原因</h2></div>
+              <div id="filter-bars" class="bars"></div>
+            </div>
+            <div class="card">
+              <div class="card-head"><h2>去重规则命中</h2></div>
+              <div id="rule-bars" class="bars"></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <div class="tabs" id="tabs">
+                <button class="tab active" data-tab="groups">合并组</button>
+                <button class="tab" data-tab="suspected">疑似重复</button>
+                <button class="tab" data-tab="filtered">质量门</button>
+                <button class="tab" data-tab="merged">统一记录</button>
+                <button class="tab" data-tab="params">参数与导出</button>
+              </div>
+              <input id="search-input" class="search" placeholder="搜索题名、DOI 或来源" />
+            </div>
+            <div id="tab-body" class="tab-body"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

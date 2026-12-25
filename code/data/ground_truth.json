@@ -1,0 +1,226 @@
+{
+  "note": "由构建方式保证的同文献多源对应关系：Crossref 记录按 OpenAlex 记录的 DOI 逐条抓取，arXiv 记录按 OpenAlex 记录的 arXiv ID 抓取。",
+  "topic": "intelligent agent",
+  "crossref_by_doi": [
+    {
+      "doi": "10.1016/j.ijhcs.2022.102922",
+      "file": "data/raw/crossref/f664c57dcc3b66b5.json"
+    },
+    {
+      "doi": "10.1016/b978-0-12-822952-1.00016-4",
+      "file": "data/raw/crossref/70113090bc71310e.json"
+    },
+    {
+      "doi": "10.58532/nbennurgodpsw11n1",
+      "file": "data/raw/crossref/7ac3c2a99363338e.json"
+    },
+    {
+      "doi": "10.1016/b978-0-323-95502-7.00039-7",
+      "file": "data/raw/crossref/01e279e18e9e1745.json"
+    },
+    {
+      "doi": "10.3390/fi15060196",
+      "file": "data/raw/crossref/041ee83c2b46fe36.json"
+    },
+    {
+      "doi": "10.11114/ijsss.v10i6.5731",
+      "file": "data/raw/crossref/7ab2754a7ee336de.json"
+    },
+    {
+      "doi": "10.4324/9781003320852-16",
+      "file": "data/raw/crossref/87a43e20baa8b317.json"
+    },
+    {
+      "doi": "10.1007/s11432-026-5026-5",
+      "file": "data/raw/crossref/3e3ba550d7df5a1e.json"
+    },
+    {
+      "doi": "10.1007/978-3-032-21408-9_4",
+      "file": "data/raw/crossref/9c654a73b435b8cd.json"
+    },
+    {
+      "doi": "10.58532/nbennurgodpsw4n1",
+      "file": "data/raw/crossref/9443988cb6a81cbf.json"
+    },
+    {
+      "doi": "10.29304/jqcm.2021.13.2.816",
+      "file": "data/raw/crossref/16691f22a71378dd.json"
+    },
+    {
+      "doi": "10.1016/j.artint.2025.104421",
+      "file": "data/raw/crossref/2eeaa62341aed5c1.json"
+    },
+    {
+      "doi": "10.1201/b23322-4",
+      "file": "data/raw/crossref/55976346011524bd.json"
+    },
+    {
+      "doi": "10.1201/9781032628431-9",
+      "file": "data/raw/crossref/d2f58127d1ec9283.json"
+    },
+    {
+      "doi": "10.54596/2958-0048-2025-4-182-194",
+      "file": "data/raw/crossref/a365530b7ab13813.json"
+    },
+    {
+      "doi": "10.1109/icccnt56998.2023.10307140",
+      "file": "data/raw/crossref/faa7e43e08836da7.json"
+    },
+    {
+      "doi": "10.1111/bjop.12740",
+      "file": "data/raw/crossref/6ae25a3a465e7ce5.json"
+    },
+    {
+      "doi": "10.1016/j.cirp.2021.04.049",
+      "file": "data/raw/crossref/fbb205d90a61bd85.json"
+    },
+    {
+      "doi": "10.1063/5.0271341",
+      "file": "data/raw/crossref/0f139814d1a3b6c3.json"
+    },
+    {
+      "doi": "10.3390/math9010103",
+      "file": "data/raw/crossref/ac4e2eee4e9c70c0.json"
+    },
+    {
+      "doi": "10.24963/ijcai.2024/912",
+      "file": "data/raw/crossref/4558fa4abb3ca7f7.json"
+    },
+    {
+      "doi": "10.1201/9781042001064-202",
+      "file": "data/raw/crossref/a0dbadbeac3a8dc8.json"
+    },
+    {
+      "doi": "10.7759/cureus.64115",
+      "file": "data/raw/crossref/0465a62171103e34.json"
+    },
+    {
+      "doi": "10.20944/preprints202211.0450.v2",
+      "file": "data/raw/crossref/a50785d687a1c1e3.json"
+    },
+    {
+      "doi": "10.1080/00140139.2026.2618599",
+      "file": "data/raw/crossref/60eb8651c0634eb7.json"
+    },
+    {
+      "doi": "10.1093/oso/9780192845290.003.0013",
+      "file": "data/raw/crossref/1abd03721233abd9.json"
+    },
+    {
+      "doi": "10.1007/978-3-030-87687-6_10",
+      "file": "data/raw/crossref/1606df824195dcd6.json"
+    },
+    {
+      "doi": "10.4018/979-8-3693-7793-2.ch007",
+      "file": "data/raw/crossref/64be4923d9ac8a46.json"
+    },
+    {
+      "doi": "10.1145/3637528.3671646",
+      "file": "data/raw/crossref/343bf104557fbfb3.json"
+    },
+    {
+      "doi": "10.1145/3590837.3590868",
+      "file": "data/raw/crossref/7c953651afee3005.json"
+    },
+    {
+      "doi": "10.3390/app13021163",
+      "file": "data/raw/crossref/aef074c6bd7f28b5.json"
+    },
+    {
+      "doi": "10.1201/9781003499466-2",
+      "file": "data/raw/crossref/6e4b9745c2b32b1a.json"
+    },
+    {
+      "doi": "10.62019/abbdm.v5i1.298",
+      "file": "data/raw/crossref/e31c7cd778c97ef6.json"
+    },
+    {
+      "doi": "10.24963/ijcai.2021/691",
+      "file": "data/raw/crossref/31af0a05b1f39015.json"
+    },
+    {
+      "doi": "10.1002/widm.70111",
+      "file": "data/raw/crossref/954582061e24786d.json"
+    },
+    {
+      "doi": "10.63677/jqlap.2025.186700",
+      "file": "data/raw/crossref/9f641210fc2ab768.json"
+    },
+    {
+      "doi": "10.1007/978-3-030-96627-0_26",
+      "file": "data/raw/crossref/1fa82adc6615c56c.json"
+    },
+    {
+      "doi": "10.1007/978-3-032-04845-5_10",
+      "file": "data/raw/crossref/99e5e06aa3e1675e.json"
+    },
+    {
+      "doi": "10.1007/978-3-032-02675-0_10",
+      "file": "data/raw/crossref/ff2c54dd796157ce.json"
+    },
+    {
+      "doi": "10.1049/icp.2022.0400",
+      "file": "data/raw/crossref/ac50bf27480a165c.json"
+    },
+    {
+      "doi": "10.1109/jbhi.2024.3464555",
+      "file": "data/raw/crossref/e327c49bfaea4e66.json"
+    }
+  ],
+  "openalex_dois": [
+    "10.1016/j.ijhcs.2022.102922",
+    "10.48550/arxiv.2310.01557",
+    "10.1016/b978-0-12-822952-1.00016-4",
+    "10.48550/arxiv.2306.10225",
+    "10.58532/nbennurgodpsw11n1",
+    "10.1016/b978-0-323-95502-7.00039-7",
+    "10.3390/fi15060196",
+    "10.11114/ijsss.v10i6.5731",
+    "10.4324/9781003320852-16",
+    "10.1007/s11432-026-5026-5",
+    "10.1007/978-3-032-21408-9_4",
+    "10.58532/nbennurgodpsw4n1",
+    "10.29304/jqcm.2021.13.2.816",
+    "10.1016/j.artint.2025.104421",
+    "10.1201/b23322-4",
+    "10.1201/9781032628431-9",
+    "10.54596/2958-0048-2025-4-182-194",
+    "10.1109/icccnt56998.2023.10307140",
+    "10.1111/bjop.12740",
+    "10.1016/j.cirp.2021.04.049",
+    "10.1063/5.0271341",
+    "10.3390/math9010103",
+    "10.24963/ijcai.2024/912",
+    "10.1201/9781042001064-202",
+    "10.7759/cureus.64115",
+    "10.20944/preprints202211.0450.v2",
+    "10.1080/00140139.2026.2618599",
+    "10.1093/oso/9780192845290.003.0013",
+    "10.1007/978-3-030-87687-6_10",
+    "10.4018/979-8-3693-7793-2.ch007",
+    "10.1145/3637528.3671646",
+    "10.1145/3590837.3590868",
+    "10.3390/app13021163",
+    "10.1201/9781003499466-2",
+    "10.62019/abbdm.v5i1.298",
+    "10.24963/ijcai.2021/691",
+    "10.1002/widm.70111",
+    "10.63677/jqlap.2025.186700",
+    "10.1007/978-3-030-96627-0_26",
+    "10.1007/978-3-032-04845-5_10",
+    "10.1007/978-3-032-02675-0_10",
+    "10.48550/arxiv.2402.06694",
+    "10.1049/icp.2022.0400",
+    "10.5281/zenodo.20257725",
+    "10.1109/jbhi.2024.3464555"
+  ],
+  "arxiv_ids": [
+    "2310.01557",
+    "2306.10225",
+    "2406.07089",
+    "2404.13244",
+    "2312.06677",
+    "2401.03428",
+    "2402.06694"
+  ]
+}

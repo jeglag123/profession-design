@@ -1,0 +1,299 @@
+{
+  "docx": "doc/专项设计论文.docx",
+  "pdf": "doc/专项设计论文.pdf",
+  "pages": 45,
+  "cjk_chars": 16142,
+  "latin_tokens": 1551,
+  "toc_count": 1,
+  "toc_updated": true,
+  "pdf_producer": "LibreOffice 25.2.3.2 (X86_64)",
+  "generated_at": "2026-12-25",
+  "note": "docx 由 doc/tools/build_docx.py 重建；目录域由 LibreOffice 更新后导出 PDF。沙箱无宋体/黑体，PDF 以 Noto Serif/Sans CJK 代替；最终提交前请在装有 Word 的 Windows 环境运行 doc/tools/finalize_docx.py 并用宋体/黑体导出 PDF。",
+  "headings": [
+    {
+      "text": "第 1 章 绪论",
+      "level": 1,
+      "page": 1
+    },
+    {
+      "text": "1.1 课题背景与意义",
+      "level": 2,
+      "page": 1
+    },
+    {
+      "text": "1.2 国内外研究现状概述",
+      "level": 2,
+      "page": 1
+    },
+    {
+      "text": "1.3 课题任务与主要工作",
+      "level": 2,
+      "page": 2
+    },
+    {
+      "text": "1.4 与毕业设计的关系与边界",
+      "level": 2,
+      "page": 2
+    },
+    {
+      "text": "1.5 论文组织结构",
+      "level": 2,
+      "page": 2
+    },
+    {
+      "text": "第 2 章 相关技术与文献综述",
+      "level": 1,
+      "page": 4
+    },
+    {
+      "text": "2.1 多源学术数据与元数据互操作",
+      "level": 2,
+      "page": 4
+    },
+    {
+      "text": "2.2 记录链接与重复检测方法",
+      "level": 2,
+      "page": 4
+    },
+    {
+      "text": "2.3 作者名消歧与实体对齐",
+      "level": 2,
+      "page": 5
+    },
+    {
+      "text": "2.4 中文题录质量治理与检索系统",
+      "level": 2,
+      "page": 5
+    },
+    {
+      "text": "2.5 现有方案的取舍与本设计定位",
+      "level": 2,
+      "page": 5
+    },
+    {
+      "text": "第 3 章 需求分析",
+      "level": 1,
+      "page": 7
+    },
+    {
+      "text": "3.1 任务来源与使用场景",
+      "level": 2,
+      "page": 7
+    },
+    {
+      "text": "3.2 功能需求",
+      "level": 2,
+      "page": 7
+    },
+    {
+      "text": "3.3 非功能需求",
+      "level": 2,
+      "page": 8
+    },
+    {
+      "text": "3.4 可行性分析",
+      "level": 2,
+      "page": 9
+    },
+    {
+      "text": "第 4 章 系统设计",
+      "level": 1,
+      "page": 10
+    },
+    {
+      "text": "4.1 总体架构",
+      "level": 2,
+      "page": 10
+    },
+    {
+      "text": "4.2 统一记录模型",
+      "level": 2,
+      "page": 11
+    },
+    {
+      "text": "4.3 字段归一化规则",
+      "level": 2,
+      "page": 12
+    },
+    {
+      "text": "4.4 质量门规则",
+      "level": 2,
+      "page": 12
+    },
+    {
+      "text": "4.5 候选对生成与记录对判定",
+      "level": 2,
+      "page": 13
+    },
+    {
+      "text": "4.5.1 候选对生成",
+      "level": 2,
+      "page": 13
+    },
+    {
+      "text": "4.5.2 记录对判定",
+      "level": 2,
+      "page": 13
+    },
+    {
+      "text": "4.6 分组与字段合并",
+      "level": 2,
+      "page": 15
+    },
+    {
+      "text": "4.7 参数与接口设计",
+      "level": 2,
+      "page": 15
+    },
+    {
+      "text": "第 5 章 系统实现",
+      "level": 1,
+      "page": 17
+    },
+    {
+      "text": "5.1 实现环境与目录结构",
+      "level": 2,
+      "page": 17
+    },
+    {
+      "text": "5.2 来源适配与归一化实现",
+      "level": 2,
+      "page": 17
+    },
+    {
+      "text": "5.3 质量门与去重实现",
+      "level": 2,
+      "page": 18
+    },
+    {
+      "text": "5.4 合并、报告与命令行实现",
+      "level": 2,
+      "page": 18
+    },
+    {
+      "text": "5.5 Web 服务与前端实现",
+      "level": 2,
+      "page": 19
+    },
+    {
+      "text": "5.5.1 服务端实现",
+      "level": 2,
+      "page": 19
+    },
+    {
+      "text": "5.5.2 前端界面",
+      "level": 2,
+      "page": 19
+    },
+    {
+      "text": "5.6 离线复现与数据固化",
+      "level": 2,
+      "page": 24
+    },
+    {
+      "text": "第 6 章 测试与评估",
+      "level": 1,
+      "page": 26
+    },
+    {
+      "text": "6.1 测试环境与数据",
+      "level": 2,
+      "page": 26
+    },
+    {
+      "text": "6.2 自动化测试",
+      "level": 2,
+      "page": 26
+    },
+    {
+      "text": "6.3 接口冒烟与运行演示",
+      "level": 2,
+      "page": 26
+    },
+    {
+      "text": "6.4 默认参数下的分析结果",
+      "level": 2,
+      "page": 27
+    },
+    {
+      "text": "6.4.1 质量门过滤结果",
+      "level": 2,
+      "page": 28
+    },
+    {
+      "text": "6.4.2 合并结果与字段冲突",
+      "level": 2,
+      "page": 29
+    },
+    {
+      "text": "6.5 正例召回与负例误合并",
+      "level": 2,
+      "page": 29
+    },
+    {
+      "text": "6.5.1 构造正例对召回",
+      "level": 2,
+      "page": 29
+    },
+    {
+      "text": "6.5.2 已知负例对与消融对照",
+      "level": 2,
+      "page": 30
+    },
+    {
+      "text": "6.6 人工核查",
+      "level": 2,
+      "page": 30
+    },
+    {
+      "text": "6.7 参数敏感性与规则边界",
+      "level": 2,
+      "page": 30
+    },
+    {
+      "text": "6.8 有效性威胁与结论边界",
+      "level": 2,
+      "page": 31
+    },
+    {
+      "text": "第 7 章 总结与展望",
+      "level": 1,
+      "page": 33
+    },
+    {
+      "text": "7.1 主要工作与结论",
+      "level": 2,
+      "page": 33
+    },
+    {
+      "text": "7.2 不足与展望",
+      "level": 2,
+      "page": 33
+    },
+    {
+      "text": "参考文献",
+      "level": 1,
+      "page": 35
+    },
+    {
+      "text": "致谢",
+      "level": 1,
+      "page": 37
+    },
+    {
+      "text": "附录 A 术语与缩略语",
+      "level": 1,
+      "page": 38
+    },
+    {
+      "text": "附录 B 运行与复现说明",
+      "level": 1,
+      "page": 39
+    },
+    {
+      "text": "附录 C 输出文件与判定对象",
+      "level": 1,
+      "page": 40
+    }
+  ]
+}

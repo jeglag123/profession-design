@@ -1,0 +1,537 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/ZQpooJ+4ZbqUuUsW2ArkZada+rU</id>
+  <title>arXiv Query: search_query=all:"intelligent agent" AND submittedDate:"202101010000 TO 202612312359"&amp;id_list=&amp;start=0&amp;max_results=20</title>
+  <updated>2026-12-25T02:43:02Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22intelligent+agent%22+AND+submittedDate:%22202101010000+TO+202612312359%22&amp;start=0&amp;max_results=20&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>20</opensearch:itemsPerPage>
+  <opensearch:totalResults>1018</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2106.07114v1</id>
+    <title>Intelligent Agent for Hurricane Emergency Identification and Text Information Extraction from Streaming Social Media Big Data</title>
+    <updated>2021-06-14T00:12:27Z</updated>
+    <link href="https://arxiv.org/abs/2106.07114v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2106.07114v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents our research on leveraging social media Big Data and AI to support hurricane disaster emergency response. The current practice of hurricane emergency response for rescue highly relies on emergency call centres. The more recent Hurricane Harvey event reveals the limitations of the current systems. We use Hurricane Harvey and the associated Houston flooding as the motivating scenario to conduct research and develop a prototype as a proof-of-concept of using an intelligent agent as a complementary role to support emergency centres in hurricane emergency response. This intelligent agent is used to collect real-time streaming tweets during a natural disaster event, to identify tweets requesting rescue, to extract key information such as address and associated geocode, and to visualize the extracted information in an interactive map in decision supports. Our experiment shows promising outcomes and the potential application of the research in support of hurricane emergency response.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-06-14T00:12:27Z</published>
+    <arxiv:comment>16 pages, 3 figures, and 1 table</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Jingwei Huang</name>
+    </author>
+    <author>
+      <name>Wael Khallouli</name>
+    </author>
+    <author>
+      <name>Ghaith Rabadi</name>
+    </author>
+    <author>
+      <name>Mamadou Seck</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.07129v1</id>
+    <title>MVLLaVA: An Intelligent Agent for Unified and Flexible Novel View Synthesis</title>
+    <updated>2024-09-11T09:25:37Z</updated>
+    <link href="https://arxiv.org/abs/2409.07129v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.07129v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper introduces MVLLaVA, an intelligent agent designed for novel view synthesis tasks. MVLLaVA integrates multiple multi-view diffusion models with a large multimodal model, LLaVA, enabling it to handle a wide range of tasks efficiently. MVLLaVA represents a versatile and unified platform that adapts to diverse input types, including a single image, a descriptive caption, or a specific change in viewing azimuth, guided by language instructions for viewpoint generation. We carefully craft task-specific instruction templates, which are subsequently used to fine-tune LLaVA. As a result, MVLLaVA acquires the capability to generate novel view images based on user instructions, demonstrating its flexibility across diverse tasks. Experiments are conducted to validate the effectiveness of MVLLaVA, demonstrating its robust performance and versatility in tackling diverse novel view synthesis challenges.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-11T09:25:37Z</published>
+    <arxiv:comment>project page: https://jamesjg.github.io/MVLLaVA_homepage/</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Hanyu Jiang</name>
+    </author>
+    <author>
+      <name>Jian Xue</name>
+    </author>
+    <author>
+      <name>Xing Lan</name>
+    </author>
+    <author>
+      <name>Guohong Hu</name>
+    </author>
+    <author>
+      <name>Ke Lu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.21312v1</id>
+    <title>$\texttt{PatentAgent}$: Intelligent Agent for Automated Pharmaceutical Patent Analysis</title>
+    <updated>2024-10-25T19:15:08Z</updated>
+    <link href="https://arxiv.org/abs/2410.21312v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.21312v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Pharmaceutical patents play a vital role in biochemical industries, especially in drug discovery, providing researchers with unique early access to data, experimental results, and research insights. With the advancement of machine learning, patent analysis has evolved from manual labor to tasks assisted by automatic tools. However, there still lacks an unified agent that assists every aspect of patent analysis, from patent reading to core chemical identification. Leveraging the capabilities of Large Language Models (LLMs) to understand requests and follow instructions, we introduce the $\textbf{first}$ intelligent agent in this domain, $\texttt{PatentAgent}$, poised to advance and potentially revolutionize the landscape of pharmaceutical research. $\texttt{PatentAgent}$ comprises three key end-to-end modules -- $\textit{PA-QA}$, $\textit{PA-Img2Mol}$, and $\textit{PA-CoreId}$ -- that respectively perform (1) patent question-answering, (2) image-to-molecular-structure conversion, and (3) core chemical structure identification, addressing the essential needs of scientists and practitioners in pharmaceutical patent analysis. Each module of $\texttt{PatentAgent}$ demonstrates significant effectiveness with the updated algorithm and the synergistic design of $\texttt{PatentAgent}$ framework. $\textit{PA-Img2Mol}$ outperforms existing methods across CLEF, JPO, UOB, and USPTO patent benchmarks with an accuracy gain between 2.46% and 8.37% while $\textit{PA-CoreId}$ realizes accuracy improvement ranging from 7.15% to 7.62% on PatentNetML benchmark. Our code and dataset will be publicly available.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-25T19:15:08Z</published>
+    <arxiv:comment>7 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Xin Wang</name>
+    </author>
+    <author>
+      <name>Yifan Zhang</name>
+    </author>
+    <author>
+      <name>Xiaojing Zhang</name>
+    </author>
+    <author>
+      <name>Longhui Yu</name>
+    </author>
+    <author>
+      <name>Xinna Lin</name>
+    </author>
+    <author>
+      <name>Jindong Jiang</name>
+    </author>
+    <author>
+      <name>Bin Ma</name>
+    </author>
+    <author>
+      <name>Kaicheng Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.07089v4</id>
+    <title>RS-Agent: Automating Remote Sensing Tasks through Intelligent Agent</title>
+    <updated>2026-07-07T07:03:43Z</updated>
+    <link href="https://arxiv.org/abs/2406.07089v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.07089v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent advances in Multimodal Large Language Models (MLLMs) have shown promise for remote sensing tasks such as visual question answering and scene understanding. However, existing models remain limited to basic instruction-following and struggle with real-world scenarios that require multi-source data integration, fine-grained spatial reasoning, and domain expertise. To address this gap, we propose RS-Agent, a domain-adapted intelligent agent that connects user intent with professional remote sensing workflows through structured task planning and tool orchestration. RS-Agent consists of four components aligned with typical remote sensing workflows: a Central Controller for intent understanding and process planning, a dynamic toolkit for tool execution, a Solution Space for task-specific expert guidance, and a Knowledge Space for domain knowledge support. We further introduce Task-Aware Retrieval, which improves planning by identifying task types and retrieving expert-defined solutions, and DualRAG, a weighted dual-path retrieval-augmented generation method that enhances the relevance and completeness of retrieved knowledge. RS-Agent natively supports multiple imaging modalities, including optical and SAR imagery, and can automatically organize dedicated SAR processing tools into executable workflows. Experiments on 9 datasets and 18 remote sensing tasks show that RS-Agent significantly outperforms state-of-the-art MLLMs, achieving over 95% task planning accuracy and strong results in scene classification, object counting, and remote sensing visual question answering. These results demonstrate the value of combining LLM reasoning with remote sensing expertise for intelligent geospatial analysis.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-11T09:30:02Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <arxiv:journal_ref>SCIENCE CHINA Information Sciences, 69(8), 180302 (2026)</arxiv:journal_ref>
+    <author>
+      <name>Wenjia Xu</name>
+    </author>
+    <author>
+      <name>Zijian Yu</name>
+    </author>
+    <author>
+      <name>Boyang Mu</name>
+    </author>
+    <author>
+      <name>Jiuniu Wang</name>
+    </author>
+    <author>
+      <name>Zhiwei Wei</name>
+    </author>
+    <author>
+      <name>Mugen Peng</name>
+    </author>
+    <arxiv:doi>10.1007/s11432-026-5026-5</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s11432-026-5026-5" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.22002v1</id>
+    <title>dMRI-Agent: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows</title>
+    <updated>2026-12-14T11:14:05Z</updated>
+    <link href="https://arxiv.org/abs/2612.22002v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.22002v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Diffusion MRI (dMRI) is essential for characterizing white-matter connectivity and brain tissue microstructure, supporting a wide range of neuroscientific and clinical investigations. However, dMRI analysis involves complex computational workflows spanning data preprocessing, tissue modeling, connectivity analysis, and result interpretation, whose execution requires substantial domain expertise and coordination across heterogeneous software tools. Here, we introduce dMRI-Agent, a large language model (LLM)-driven intelligent agent system that automates dMRI processing and analysis through natural-language instructions. dMRI-Agent incorporates an expert-guided protocol design that integrates domain-specific knowledge and established analysis practices to guide and constrain agent decision-making. Further, dMRI-Agent adopts an adaptive Planner--Executor architecture that separates global workflow planning from stage-level execution, mitigating contextual burden and improving computational efficiency. Integrated into 3D Slicer, dMRI-Agent provides an accessible interface for user interaction, data management, and result visualization, leveraging an established neuroimaging platform and its broader user and developer ecosystem. Evaluations across heterogeneous datasets and benchmark dMRI workflows demonstrate that dMRI-Agent reproduces manually generated reference outputs while incurring substantially lower computational costs than representative general-purpose agents. Together, these findings establish the potential of intelligent agents to enable reliable, efficient, and extensible automation of complex dMRI analysis, lowering the barrier to conducting reproducible neuroimaging research. Code and usage instructions are available at https://github.com/NeuroDMRI/dMRI-Agent.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-14T11:14:05Z</published>
+    <arxiv:comment>15 pages, 6 figures, 2 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Wei Zhang</name>
+    </author>
+    <author>
+      <name>Chengjin Li</name>
+    </author>
+    <author>
+      <name>Guanlin Huang</name>
+    </author>
+    <author>
+      <name>Yui Lo</name>
+    </author>
+    <author>
+      <name>Ye Wu</name>
+    </author>
+    <author>
+      <name>Li Yin</name>
+    </author>
+    <author>
+      <name>Yuqian Chen</name>
+    </author>
+    <author>
+      <name>Fan Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.06694v1</id>
+    <title>Scaling Intelligent Agents in Combat Simulations for Wargaming</title>
+    <updated>2024-02-08T21:57:10Z</updated>
+    <link href="https://arxiv.org/abs/2402.06694v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.06694v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Remaining competitive in future conflicts with technologically-advanced competitors requires us to accelerate our research and development in artificial intelligence (AI) for wargaming. More importantly, leveraging machine learning for intelligent combat behavior development will be key to one day achieving superhuman performance in this domain--elevating the quality and accelerating the speed of our decisions in future wars. Although deep reinforcement learning (RL) continues to show promising results in intelligent agent behavior development in games, it has yet to perform at or above the human level in the long-horizon, complex tasks typically found in combat modeling and simulation. Capitalizing on the proven potential of RL and recent successes of hierarchical reinforcement learning (HRL), our research is investigating and extending the use of HRL to create intelligent agents capable of performing effectively in these large and complex simulation environments. Our ultimate goal is to develop an agent capable of superhuman performance that could then serve as an AI advisor to military planners and decision-makers. This papers covers our ongoing approach and the first three of our five research areas aimed at managing the exponential growth of computations that have thus far limited the use of AI in combat simulations: (1) developing an HRL training framework and agent architecture for combat units; (2) developing a multi-model framework for agent decision-making; (3) developing dimension-invariant observation abstractions of the state space to manage the exponential growth of computations; (4) developing an intrinsic rewards engine to enable long-term planning; and (5) implementing this framework into a higher-fidelity combat simulation.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-08T21:57:10Z</published>
+    <arxiv:comment>arXiv admin note: text overlap with arXiv:2402.06075</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>I/ITSEC Conference Proceedings 2023</arxiv:journal_ref>
+    <author>
+      <name>Scotty Black</name>
+    </author>
+    <author>
+      <name>Christian Darken</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.02752v2</id>
+    <title>HINTs: Sensemaking on large collections of documents with Hypergraph visualization and INTelligent agents</title>
+    <updated>2025-08-12T05:03:45Z</updated>
+    <link href="https://arxiv.org/abs/2403.02752v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.02752v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Sensemaking on a large collection of documents (corpus) is a challenging task often found in fields such as market research, legal studies, intelligence analysis, political science, computational linguistics, etc. Previous works approach this problem either from a topic- or entity-based perspective, but they lack interpretability and trust due to poor model alignment. In this paper, we present HINTs, a visual analytics approach that combines topic- and entity-based techniques seamlessly and integrates Large Language Models (LLMs) as both a general NLP task solver and an intelligent agent. By leveraging the extraction capability of LLMs in the data preparation stage, we model the corpus as a hypergraph that matches the user's mental model when making sense of the corpus. The constructed hypergraph is hierarchically organized with an agglomerative clustering algorithm by combining semantic and connectivity similarity. The system further integrates an LLM-based intelligent chatbot agent in the interface to facilitate sensemaking. To demonstrate the generalizability and effectiveness of the HINTs system, we present two case studies on different domains and a comparative user study. We report our insights on the behavior patterns and challenges when intelligent agents are used to facilitate sensemaking. We find that while intelligent agents can address many challenges in sensemaking, the visual hints that visualizations provide are necessary to address the new problems brought by intelligent agents. We discuss limitations and future work for combining interactive visualization and LLMs more profoundly to better support corpus analysis.</summary>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-05T08:15:57Z</published>
+    <arxiv:primary_category term="cs.HC"/>
+    <arxiv:journal_ref>IEEE Transactions on Visualization and Computer Graphics, vol. 31, no. 9, pp. 5532-5546, Sept. 2025</arxiv:journal_ref>
+    <author>
+      <name>Sam Yu-Te Lee</name>
+    </author>
+    <author>
+      <name>Kwan-Liu Ma</name>
+    </author>
+    <arxiv:doi>10.1109/TVCG.2024.3459961</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TVCG.2024.3459961" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.16816v1</id>
+    <title>The intelligent agent model -- a fully two-dimensional microscopic traffic flow model</title>
+    <updated>2023-10-25T17:46:06Z</updated>
+    <link href="https://arxiv.org/abs/2310.16816v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.16816v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recently, a fully two-dimensional microscopic traffic flow model for lane-free vehicular traffic flow has been proposed [Physica A, 509, pp. 1-11 (2018)]. In this contribution, we generalize this model to describe any kind of human-driven directed flow including lane-based vehicular flow, lane-free mixed traffic, bicycle traffic, and pedestrian flow. The proposed intelligent-agent model (IAM) has the same philosophy as the well-known social-force model (SFM) for pedestrians but the interaction and boundary forces are based on car-following models making this model suitable for higher speeds. Depending on the underlying car-following model, the IAM includes anticipation, response to relative velocities, and accident-free driving. When adding a suitable floor field, the IAM reverts to an integrated car-following and lane-changing model with continuous lane changes. We simulate this model in several lane-based and lane-free environments in various geometries with and without obstacles. We observe that the model produces accident-free traffic flow reproducing the observed self-organisation phenomena.</summary>
+    <category term="physics.soc-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="nlin.AO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-25T17:46:06Z</published>
+    <arxiv:comment>Accepted by Transportation Letters: the International Journal of Transportation Research</arxiv:comment>
+    <arxiv:primary_category term="physics.soc-ph"/>
+    <author>
+      <name>Martin Treiber</name>
+    </author>
+    <author>
+      <name>Ankit Anil Chaudhari</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.38067v1</id>
+    <title>Accumulated Expectations Improve Intelligent Agent Adaptation in Dynamic Environments</title>
+    <updated>2026-12-22T23:50:55Z</updated>
+    <link href="https://arxiv.org/abs/2612.38067v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.38067v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Intelligent agents that adapt to dynamic environments need to (1) verify that the actual effects of their actions are consistent with their expected effects (generated during planning) and (2) change their execution schedules, actions, plans or goals if discrepancies arise among the expected and actual effects. In this paper we introduce accumulated expectations, which are a new type of expectations that maintain a history of the assumed effects of an agent's executed actions to enhance its adaptation abilities. We formally define accumulated expectations, contrast them with other forms of expectations that have previously been studied, and test them in dynamic simulation environments using both a single agent task domain (maritime search and rescue) and a multiagent task domain (aerial survey). In our evaluations, we found that agents that use accumulated expectations significantly outperform agents that do not use them. More specifically, for the maritime search and rescue domain, using accumulated expectations reduces the negative impact of a dynamic element on performance, and for the aerial survey domain, it improves performance through positive interactions among the agents' behaviors.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-22T23:50:55Z</published>
+    <arxiv:comment>18 pages, 4 figures, 1 table. Proceedings of the 12th Annual Conference on Advances in Cognitive Systems (ACS 2025)</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <arxiv:journal_ref>Proceedings of the 12th Annual Conference on Advances in Cognitive Systems (ACS 2025)</arxiv:journal_ref>
+    <author>
+      <name>Paola Rizzo</name>
+    </author>
+    <author>
+      <name>Hector Munoz Avila</name>
+    </author>
+    <author>
+      <name>David W. Aha</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2306.10225v2</id>
+    <title>Genes in Intelligent Agents</title>
+    <updated>2023-10-27T14:10:23Z</updated>
+    <link href="https://arxiv.org/abs/2306.10225v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.10225v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The genes in nature give the lives on earth the current biological intelligence through transmission and accumulation over billions of years. Inspired by the biological intelligence, artificial intelligence (AI) has devoted to building the machine intelligence. Although it has achieved thriving successes, the machine intelligence still lags far behind the biological intelligence. The reason may lie in that animals are born with some intelligence encoded in their genes, but machines lack such intelligence and learn from scratch. Inspired by the genes of animals, we define the ``genes'' of machines named as the ``learngenes'' and propose the Genetic Reinforcement Learning (GRL). GRL is a computational framework that simulates the evolution of organisms in reinforcement learning (RL) and leverages the learngenes to learn and evolve the intelligence agents. Leveraging GRL, we first show that the learngenes take the form of the fragments of the agents' neural networks and can be inherited across generations. Second, we validate that the learngenes can transfer ancestral experience to the agents and bring them instincts and strong learning abilities. Third, we justify the Lamarckian inheritance of the intelligent agents and the continuous evolution of the learngenes. Overall, the learngenes have taken the machine intelligence one more step toward the biological intelligence.</summary>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-06-17T01:24:11Z</published>
+    <arxiv:primary_category term="cs.NE"/>
+    <author>
+      <name>Fu Feng</name>
+    </author>
+    <author>
+      <name>Jing Wang</name>
+    </author>
+    <author>
+      <name>Xu Yang</name>
+    </author>
+    <author>
+      <name>Xin Geng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.18140v1</id>
+    <title>Large Language Model-Empowered Intelligent Agent for Adaptive Fast-Charging Control of Lithium-Ion Batteries</title>
+    <updated>2026-11-13T13:11:04Z</updated>
+    <link href="https://arxiv.org/abs/2611.18140v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.18140v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fast charging of lithium-ion batteries is a multi-objective control problem that requires reducing charging time and sustaining high energy throughput while suppressing accelerated degradation and safety-critical electrochemical reactions. Conventional protocols are easy to implement but have limited ability to adapt to variations in battery chemistry, operating conditions, and aging state. Model-based optimization and conventional data-driven control often require accurate models, costly iterative search, or task-specific policies. We develop a large language model (LLM)-empowered intelligent agent for adaptive battery fast-charging control. In this closed-loop framework, the agent interprets structured battery states, generates executable charging actions, observes the resulting battery response, and continuously adjusts subsequent decisions. We construct a large-scale simulation corpus with PyBaMM across five battery chemistries and 11 parameter sets and convert the resulting state-action-response trajectories into structured process data for agent training. Our two-stage strategy combines supervised fine-tuning (SFT) and Group Relative Policy Optimization (GRPO). SFT establishes battery-control semantics and feasible decision priors from simulation-derived demonstrations. GRPO aligns the agent with a multi-objective control objective covering energy throughput, degradation mitigation, and operational constraints. Closed-loop simulations show that, under matched energy-throughput requirements, the agent achieves longer cycling life than conventional charging baselines and optimization-based strategies across heterogeneous battery configurations. This study provides a simulation-grounded proof of concept for using LLM agents as sequential decision makers in battery management and takes a step toward language-model-enabled control of physical energy systems.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-13T13:11:04Z</published>
+    <arxiv:comment>9 pages, 5 figures, 6 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Joey Chan</name>
+    </author>
+    <author>
+      <name>Haoyu Pan</name>
+    </author>
+    <author>
+      <name>Zhen Chen</name>
+    </author>
+    <author>
+      <name>ErShun Pan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.08302v1</id>
+    <title>General-Purpose Aerial Intelligent Agents Empowered by Large Language Models</title>
+    <updated>2025-03-11T11:13:58Z</updated>
+    <link href="https://arxiv.org/abs/2503.08302v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.08302v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The emergence of large language models (LLMs) opens new frontiers for unmanned aerial vehicle (UAVs), yet existing systems remain confined to predefined tasks due to hardware-software co-design challenges. This paper presents the first aerial intelligent agent capable of open-world task execution through tight integration of LLM-based reasoning and robotic autonomy. Our hardware-software co-designed system addresses two fundamental limitations: (1) Onboard LLM operation via an edge-optimized computing platform, achieving 5-6 tokens/sec inference for 14B-parameter models at 220W peak power; (2) A bidirectional cognitive architecture that synergizes slow deliberative planning (LLM task planning) with fast reactive control (state estimation, mapping, obstacle avoidance, and motion planning). Validated through preliminary results using our prototype, the system demonstrates reliable task planning and scene understanding in communication-constrained environments, such as sugarcane monitoring, power grid inspection, mine tunnel exploration, and biological observation applications. This work establishes a novel framework for embodied aerial artificial intelligence, bridging the gap between task planning and robotic autonomy in open environments.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-11T11:13:58Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Ji Zhao</name>
+    </author>
+    <author>
+      <name>Xiao Lin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.17450v2</id>
+    <title>Active Inference for an Intelligent Agent in Autonomous Reconnaissance Missions</title>
+    <updated>2026-09-04T09:22:30Z</updated>
+    <link href="https://arxiv.org/abs/2510.17450v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.17450v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We develop an active inference route-planning method for the autonomous control of intelligent agents. The aim is to reconnoiter a geographical area to maintain a common operational picture. To achieve this, we construct an evidence map that reflects our current understanding of the situation, incorporating both positive and "negative" sensor observations of possible target objects collected over time, and diffusing the evidence across the map as time progresses. The generative model of active inference uses Dempster-Shafer theory and a Gaussian sensor model, which provides input to the agent. The generative process employs a Bayesian approach to update a posterior probability distribution. We calculate the variational free energy for all positions within the area by assessing the divergence between a pignistic probability distribution of the evidence map and a posterior probability distribution of a target object based on the observations, including the level of surprise associated with receiving new observations. Using the free energy, we direct the agents' movements in a simulation by taking an incremental step toward a position that minimizes the free energy. This approach addresses the challenge of exploration and exploitation, allowing agents to balance searching extensive areas of the geographical map while tracking identified target objects.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-20T11:35:46Z</published>
+    <arxiv:comment>Presented at the 6th International Workshop on Active Inference, 15-17 October 2025, Montreal, Canada</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Johan Schubert</name>
+    </author>
+    <author>
+      <name>Farzad Kamrani</name>
+    </author>
+    <author>
+      <name>Tove Gustavi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2103.07011v2</id>
+    <title>Towards Socially Intelligent Agents with Mental State Transition and Human Utility</title>
+    <updated>2022-07-22T17:28:53Z</updated>
+    <link href="https://arxiv.org/abs/2103.07011v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2103.07011v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Building a socially intelligent agent involves many challenges. One of which is to track the agent's mental state transition and teach the agent to make decisions guided by its value like a human. Towards this end, we propose to incorporate mental state simulation and value modeling into dialogue agents. First, we build a hybrid mental state parser that extracts information from both the dialogue and event observations and maintains a graphical representation of the agent's mind; Meanwhile, the transformer-based value model learns human preferences from the human value dataset, ValueNet. Empirical results show that the proposed model attains state-of-the-art performance on the dialogue/action/emotion prediction task in the fantasy text-adventure game dataset, LIGHT. We also show example cases to demonstrate: (i) how the proposed mental state parser can assist the agent's decision by grounding on the context like locations and objects, and (ii) how the value model can help the agent make decisions based on its personal priorities.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-03-12T00:06:51Z</published>
+    <arxiv:comment>Long paper accepted by SIGDIAL 2022</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Liang Qiu</name>
+    </author>
+    <author>
+      <name>Yizhou Zhao</name>
+    </author>
+    <author>
+      <name>Yuan Liang</name>
+    </author>
+    <author>
+      <name>Pan Lu</name>
+    </author>
+    <author>
+      <name>Weiyan Shi</name>
+    </author>
+    <author>
+      <name>Zhou Yu</name>
+    </author>
+    <author>
+      <name>Song-Chun Zhu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.18572v1</id>
+    <title>MA$^{2}$P: A Meta-Cognitive Autonomous Intelligent Agents Framework for Complex Persuasion</title>
+    <updated>2026-05-18T15:53:12Z</updated>
+    <link href="https://arxiv.org/abs/2605.18572v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.18572v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Persuasive dialogue generation plays a vital role in decision-making, negotiation, counseling, and behavior change, yet it remains a challenging problem. In complex persuasion where the persuadee's internal states are not expressed clearly, the persuader must interpret responses, infer the persuadee's latent mental states (e.g., beliefs and desires), and translate them into targeted, strategy-consistent actions; however, current approaches often produce generic or weakly grounded responses even when such cues are identified. Moreover, although large language models (LLMs) can generate persuasive content, their performance varies substantially across domains due to uneven knowledge coverage and limited reasoning generalization. To address these challenges, we propose MA$^{2}$P, a meta-cognitive autonomous intelligent agent framework for complex persuasion. Specifically, we develop an autonomous multi-agent architecture that coordinates perception management, mental-state inference, strategy execution, memory maintenance, and performance evaluation. To mitigate cross-domain performance variation, we further design a meta-cognitive configurator that selects an appropriate meta-strategy from a structured knowledge base at the outset, thereby guiding subsequent reasoning and planning. Experimental results show that our approach achieves a higher persuasion success rate than baselines.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-18T15:53:12Z</published>
+    <arxiv:comment>22 pages, 8 figures. Accepted to Findings of ACL 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Dingyi Zhang</name>
+    </author>
+    <author>
+      <name>Ziqing Zhuang</name>
+    </author>
+    <author>
+      <name>Linhai Zhang</name>
+    </author>
+    <author>
+      <name>Ziyang Gao</name>
+    </author>
+    <author>
+      <name>Deyu Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.23372v1</id>
+    <title>A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics</title>
+    <updated>2025-12-29T11:05:31Z</updated>
+    <link href="https://arxiv.org/abs/2512.23372v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.23372v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Mixed-initiative visual analytics (VA) systems, where human and artificial intelligence (AI) agents collaborate as equal partners during analysis, represented a paradigm shift in human-computer interaction. With recent advances in AI, these systems have seen an increase in sophisticated software agents that have improved task planning, reasoning, and completion capabilities. However, while existing work characterizes agent interplay and communication strategies, there is a limited understanding of the overarching design principles for intelligent agents. Through a systematic review of 90 systems (and 207 unique agents), we propose a design space of intelligent agents comprising six dimensions that collectively characterize an agent's perception, environmental understanding, action capability, and communication strategies. We contribute a novel framework for researchers and designers to explore various design choices for new systems and to situate a system in the current landscape. We conclude with future research opportunities for intelligent agents in mixed-initiative VA systems.</summary>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-29T11:05:31Z</published>
+    <arxiv:primary_category term="cs.HC"/>
+    <author>
+      <name>Tobias Stähle</name>
+    </author>
+    <author>
+      <name>Matthijs Jansen op de Haar</name>
+    </author>
+    <author>
+      <name>Sophia Boyer</name>
+    </author>
+    <author>
+      <name>Rita Sevastjanova</name>
+    </author>
+    <author>
+      <name>Arpit Narechania</name>
+    </author>
+    <author>
+      <name>Mennatallah El-Assady</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2404.13244v1</id>
+    <title>Intelligent Agents for Auction-based Federated Learning: A Survey</title>
+    <updated>2024-04-20T03:05:25Z</updated>
+    <link href="https://arxiv.org/abs/2404.13244v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2404.13244v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Auction-based federated learning (AFL) is an important emerging category of FL incentive mechanism design, due to its ability to fairly and efficiently motivate high-quality data owners to join data consumers' (i.e., servers') FL training tasks. To enhance the efficiency in AFL decision support for stakeholders (i.e., data consumers, data owners, and the auctioneer), intelligent agent-based techniques have emerged. However, due to the highly interdisciplinary nature of this field and the lack of a comprehensive survey providing an accessible perspective, it is a challenge for researchers to enter and contribute to this field. This paper bridges this important gap by providing a first-of-its-kind survey on the Intelligent Agents for AFL (IA-AFL) literature. We propose a unique multi-tiered taxonomy that organises existing IA-AFL works according to 1) the stakeholders served, 2) the auction mechanism adopted, and 3) the goals of the agents, to provide readers with a multi-perspective view into this field. In addition, we analyse the limitations of existing approaches, summarise the commonly adopted performance evaluation metrics, and discuss promising future directions leading towards effective and efficient stakeholder-oriented decision support in IA-AFL ecosystems.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-04-20T03:05:25Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Xiaoli Tang</name>
+    </author>
+    <author>
+      <name>Han Yu</name>
+    </author>
+    <author>
+      <name>Xiaoxiao Li</name>
+    </author>
+    <author>
+      <name>Sarit Kraus</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2104.01445v1</id>
+    <title>A Dynamics Perspective of Pursuit-Evasion Games of Intelligent Agents with the Ability to Learn</title>
+    <updated>2021-04-03T16:36:29Z</updated>
+    <link href="https://arxiv.org/abs/2104.01445v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2104.01445v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Pursuit-evasion games are ubiquitous in nature and in an artificial world. In nature, pursuer(s) and evader(s) are intelligent agents that can learn from experience, and dynamics (i.e., Newtonian or Lagrangian) is vital for the pursuer and the evader in some scenarios. To this end, this paper addresses the pursuit-evasion game of intelligent agents from the perspective of dynamics. A bio-inspired dynamics formulation of a pursuit-evasion game and baseline pursuit and evasion strategies are introduced at first. Then, reinforcement learning techniques are used to mimic the ability of intelligent agents to learn from experience. Based on the dynamics formulation and reinforcement learning techniques, the effects of improving both pursuit and evasion strategies based on experience on pursuit-evasion games are investigated at two levels 1) individual runs and 2) ranges of the parameters of pursuit-evasion games. Results of the investigation are consistent with nature observations and the natural law - survival of the fittest. More importantly, with respect to the result of a pursuit-evasion game of agents with baseline strategies, this study achieves a different result. It is shown that, in a pursuit-evasion game with a dynamics formulation, an evader is not able to escape from a slightly faster pursuer with an effective learned pursuit strategy, based on agile maneuvers and an effective learned evasion strategy.</summary>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-04-03T16:36:29Z</published>
+    <arxiv:primary_category term="eess.SY"/>
+    <author>
+      <name>Hao Xiong</name>
+    </author>
+    <author>
+      <name>Huanhui Cao</name>
+    </author>
+    <author>
+      <name>Lin Zhang</name>
+    </author>
+    <author>
+      <name>Wenjie Lu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.04503v5</id>
+    <title>Memory Intelligence Agent</title>
+    <updated>2026-12-21T18:45:19Z</updated>
+    <link href="https://arxiv.org/abs/2604.04503v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.04503v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deep research agents (DRAs) integrate LLM reasoning with external tools. Memory systems enable DRAs to leverage historical experiences, which are essential for efficient reasoning and autonomous evolution. Existing methods rely on retrieving similar trajectories from memory to aid reasoning, while suffering from key limitations of ineffective memory evolution and increasing storage and retrieval costs. To address these problems, we propose a novel Memory Intelligence Agent (MIA) framework, consisting of a Manager-Planner-Executor architecture. Memory Manager is a non-parametric memory system that can store compressed historical search trajectories. Planner is a parametric memory agent that can produce search plans for questions. Executor is another agent that can search and analyze information guided by the search plan. To build the MIA framework, we first adopt an alternating reinforcement learning paradigm to enhance cooperation between the Planner and the Executor. Furthermore, we enable the Planner to continuously evolve during test-time learning, with updates performed on-the-fly alongside inference without interrupting the reasoning process. Additionally, we establish a bidirectional conversion loop between parametric and non-parametric memories to achieve efficient memory evolution. Finally, we incorporate a reflection and an unsupervised judgment mechanisms to boost reasoning and self-evolution in the open world. Extensive experiments across eleven benchmarks demonstrate the superiority of MIA.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-06T07:59:52Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Jingyang Qiao</name>
+    </author>
+    <author>
+      <name>Weicheng Meng</name>
+    </author>
+    <author>
+      <name>Yu Cheng</name>
+    </author>
+    <author>
+      <name>Zhihang Lin</name>
+    </author>
+    <author>
+      <name>Zhizhong Zhang</name>
+    </author>
+    <author>
+      <name>Xin Tan</name>
+    </author>
+    <author>
+      <name>Jingyu Gong</name>
+    </author>
+    <author>
+      <name>Kun Shao</name>
+    </author>
+    <author>
+      <name>Yuan Xie</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.01557v5</id>
+    <title>SmartPlay: A Benchmark for LLMs as Intelligent Agents</title>
+    <updated>2024-03-17T23:23:31Z</updated>
+    <link href="https://arxiv.org/abs/2310.01557v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.01557v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent large language models (LLMs) have demonstrated great potential toward intelligent agents and next-gen automation, but there currently lacks a systematic benchmark for evaluating LLMs' abilities as agents. We introduce SmartPlay: both a challenging benchmark and a methodology for evaluating LLMs as agents. SmartPlay consists of 6 different games, including Rock-Paper-Scissors, Tower of Hanoi, Minecraft. Each game features a unique setting, providing up to 20 evaluation settings and infinite environment variations. Each game in SmartPlay uniquely challenges a subset of 9 important capabilities of an intelligent LLM agent, including reasoning with object dependencies, planning ahead, spatial reasoning, learning from history, and understanding randomness. The distinction between the set of capabilities each game test allows us to analyze each capability separately. SmartPlay serves not only as a rigorous testing ground for evaluating the overall performance of LLM agents but also as a road-map for identifying gaps in current methodologies. We release our benchmark at github.com/Microsoft/SmartPlay</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-02T18:52:11Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yue Wu</name>
+    </author>
+    <author>
+      <name>Xuan Tang</name>
+    </author>
+    <author>
+      <name>Tom M. Mitchell</name>
+    </author>
+    <author>
+      <name>Yuanzhi Li</name>
+    </author>
+  </entry>
+</feed>

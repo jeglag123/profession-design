@@ -1,0 +1,139 @@
+record_id,source,title,year,doi,decision,reasons,evidence
+arxiv-25c9949679,arxiv,Genes in Intelligent Agents,2023,,kept,,{}
+arxiv-b61f88f231,arxiv,RS-Agent: Automating Remote Sensing Tasks through Intelligent Agent,2024,10.1007/s11432-026-5026-5,kept,,{}
+arxiv-16e8fbb8c0,arxiv,"Exploring Large Language Model based Intelligent Agents: Definitions, Methods, and Prospects",2024,,kept,,{}
+arxiv-64d2b886e0,arxiv,Scaling Intelligent Agents in Combat Simulations for Wargaming,2024,,kept,,{}
+arxiv-3930182fcc,arxiv,SmartPlay: A Benchmark for LLMs as Intelligent Agents,2023,,kept,,{}
+arxiv-e1f0875e35,arxiv,Intelligent Agents for Auction-based Federated Learning: A Survey,2024,,kept,,{}
+arxiv-428bc79ae8,arxiv,Intelligent Virtual Assistants with LLM-based Process Automation,2023,,kept,,{}
+arxiv-fe826b0c89,arxiv,Intelligent Agent for Hurricane Emergency Identification and Text Information Extraction from Streaming Social Media Big Data,2021,,kept,,{}
+arxiv-4ebdc7f820,arxiv,MVLLaVA: An Intelligent Agent for Unified and Flexible Novel View Synthesis,2024,,kept,,{}
+arxiv-02264fa49f,arxiv,$\texttt{PatentAgent}$: Intelligent Agent for Automated Pharmaceutical Patent Analysis,2024,,kept,,{}
+arxiv-cceb294511,arxiv,RS-Agent: Automating Remote Sensing Tasks through Intelligent Agent,2024,10.1007/s11432-026-5026-5,kept,,{}
+arxiv-c4257bef8c,arxiv,dMRI-Agent: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows,2026,,kept,,{}
+arxiv-5afb94a2b2,arxiv,Scaling Intelligent Agents in Combat Simulations for Wargaming,2024,,kept,,{}
+arxiv-71a551bda5,arxiv,HINTs: Sensemaking on large collections of documents with Hypergraph visualization and INTelligent agents,2024,10.1109/tvcg.2024.3459961,kept,,{}
+arxiv-33e59a3ecd,arxiv,The intelligent agent model -- a fully two-dimensional microscopic traffic flow model,2023,,kept,,{}
+arxiv-3cd7a3f895,arxiv,Accumulated Expectations Improve Intelligent Agent Adaptation in Dynamic Environments,2026,,kept,,{}
+arxiv-1d5d2fafa3,arxiv,Genes in Intelligent Agents,2023,,kept,,{}
+arxiv-7f47b008a3,arxiv,Large Language Model-Empowered Intelligent Agent for Adaptive Fast-Charging Control of Lithium-Ion Batteries,2026,,kept,,{}
+arxiv-3b0adf0915,arxiv,General-Purpose Aerial Intelligent Agents Empowered by Large Language Models,2025,,kept,,{}
+arxiv-d250ed7f47,arxiv,Active Inference for an Intelligent Agent in Autonomous Reconnaissance Missions,2025,,kept,,{}
+arxiv-e66905fb61,arxiv,Towards Socially Intelligent Agents with Mental State Transition and Human Utility,2021,,kept,,{}
+arxiv-7292aa69c3,arxiv,MA$^{2}$P: A Meta-Cognitive Autonomous Intelligent Agents Framework for Complex Persuasion,2026,,kept,,{}
+arxiv-51555850ff,arxiv,A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics,2025,,kept,,{}
+arxiv-d36a371ece,arxiv,Intelligent Agents for Auction-based Federated Learning: A Survey,2024,,kept,,{}
+arxiv-58ba15ad4b,arxiv,A Dynamics Perspective of Pursuit-Evasion Games of Intelligent Agents with the Ability to Learn,2021,,kept,,{}
+arxiv-465c69e1db,arxiv,Memory Intelligence Agent,2026,,kept,,{}
+arxiv-75f1bb6039,arxiv,SmartPlay: A Benchmark for LLMs as Intelligent Agents,2023,,kept,,{}
+crossref-ca98d08bab,crossref,Intelligent Agents and Environment,2025,10.1016/b978-0-323-95502-7.00039-7,kept,,{}
+crossref-fa1006f63c,crossref,Task Automation Intelligent Agents: A Review,2023,10.3390/fi15060196,kept,,{}
+crossref-bf0e6ebb75,crossref,Artificial Intelligent Agent Architecture and Clinical Decision-Making in the Healthcare Sector,2024,10.7759/cureus.64115,kept,,{}
+crossref-1687a55e86,crossref,Digital optics and optical intelligent agent,2025,10.1063/5.0271341,kept,,{}
+crossref-85455cea84,crossref,Intelligent Agent for Roadway Data Analysis,2021,10.1007/978-3-030-87687-6_10,kept,,{}
+crossref-4cb5d07384,crossref,Testbed For Intelligent Agent: A survey,2021,10.29304/jqcm.2021.13.2.816,kept,,{}
+crossref-6b0752468d,crossref,Intelligent Agents and Supertools,2022,10.1093/oso/9780192845290.003.0013,kept,,{}
+crossref-a37d01f68c,crossref,Intelligent Agents for Diffused Cyber-Physical Museums,2022,10.1007/978-3-030-96627-0_26,kept,,{}
+crossref-b1b3ff87d0,crossref,"Learngene: Inheritable ""genes"" in intelligent agents",2025,10.1016/j.artint.2025.104421,kept,,{}
+crossref-d8abe37d2f,crossref,Continual Lifelong Learning for Intelligent Agents,2021,10.24963/ijcai.2021/691,kept,,{}
+crossref-78f34a81b1,crossref,Intelligent Agents with LLM-based Process Automation,2024,10.1145/3637528.3671646,kept,,{}
+crossref-a8d448a9f9,crossref,RS-Agent: automating remote sensing tasks through intelligent agent,2026,10.1007/s11432-026-5026-5,kept,,{}
+crossref-a9765fb968,crossref,Intelligent Agents for Auction-based Federated Learning: A Survey,2024,10.24963/ijcai.2024/912,kept,,{}
+crossref-17cfc36de0,crossref,Intelligent Agents,2023,10.1201/b23322-4,kept,,{}
+crossref-f51176042a,crossref,Human trust and intention to use intelligent agents: the impact of intelligent agents' ability to understand human intentions and emotions,2026,10.1080/00140139.2026.2618599,kept,,{}
+crossref-27209a86a9,crossref,Intelligent Agents in Education as the New Frontier of Intelligent Computing,2025,10.4018/979-8-3693-7793-2.ch007,kept,,{}
+crossref-d1c95a9d6d,crossref,Explainability increases trust resilience in intelligent agents,2024,10.1111/bjop.12740,kept,,{}
+crossref-b39a69c5a6,crossref,Artificial Intelligent Agent,2024,10.1201/9781003499466-2,kept,,{}
+crossref-ceb18bdaa1,crossref,Intelligent agents,2022,10.1016/b978-0-12-822952-1.00016-4,kept,,{}
+crossref-17de462ff8,crossref,Descartes' Intelligent Agent,2022,10.11114/ijsss.v10i6.5731,kept,,{}
+crossref-735d4d478f,crossref,INTRODUCTION OF INTELLIGENT AGENTS,2025,10.58532/nbennurgodpsw11n1,kept,,{}
+crossref-1ab5b7b741,crossref,Intelligent Agents for Crowdsourced Software Engineering : A Survey,2022,10.1145/3590837.3590868,kept,,{}
+crossref-2a0a8202b8,crossref,The Rise of Intelligent Agents,2024,10.4324/9781003320852-16,kept,,{}
+crossref-896d97189c,crossref,AI-BASED INTELLIGENT AGENT,2025,10.58532/nbennurgodpsw4n1,kept,,{}
+crossref-8c93901528,crossref,"Exploring Large Language Model-Based Intelligent Agents: Definitions, Methods, and Prospects",2026,10.1002/widm.70111,kept,,{}
+crossref-8f219b95ca,crossref,Intelligent Agent and Multi-agent Systems in Augmented Reality,2026,10.1007/978-3-032-04845-5_10,kept,,{}
+crossref-bceb758962,crossref,Anatomy of an Intelligent Agent,2026,10.1007/978-3-032-21408-9_4,kept,,{}
+crossref-1485f51a6d,crossref,Legal adaptation of artificial intelligent agent,2025,10.63677/jqlap.2025.186700,kept,,{}
+crossref-f30c027461,crossref,Intelligent agent for underground engineering,2026,10.1201/9781042001064-202,kept,,{}
+crossref-f9808ef811,crossref,Intelligent agents in educational technologies,2026,10.54596/2958-0048-2025-4-182-194,kept,,{}
+crossref-a35ce4e7fa,crossref,A Mathematical Theory of Knowledge for Intelligent Agents,2023,10.20944/preprints202211.0450.v2,kept,,{}
+crossref-40dedd2886,crossref,Intelligent Agents in Co-Evolving Knowledge Networks,2021,10.3390/math9010103,kept,,{}
+crossref-cff02a54fe,crossref,An intelligent agent for E-government call center,2022,10.1049/icp.2022.0400,kept,,{}
+crossref-99c3de49a4,crossref,Prediction of Emotional Empathy in Intelligent Agents to Facilitate Precise Social Interaction,2023,10.3390/app13021163,kept,,{}
+crossref-fef7d47c1e,crossref,Intelligent Agents in Digital Personality,2024,10.1201/9781032628431-9,kept,,{}
+crossref-3114b13c67,crossref,Narrative Memory based Intelligent Agents,2025,10.62019/abbdm.v5i1.298,kept,,{}
+crossref-0ca8cd74e0,crossref,RDguru: A Conversational Intelligent Agent for Rare Diseases,2025,10.1109/jbhi.2024.3464555,kept,,{}
+crossref-b650b5ee66,crossref,Modeling adoption of intelligent agents in medical imaging,2022,10.1016/j.ijhcs.2022.102922,kept,,{}
+crossref-dcc4c10edf,crossref,Disaster Assistance Intelligent Agent,2023,10.1109/icccnt56998.2023.10307140,kept,,{}
+crossref-b808c561d4,crossref,An intelligent agent-based architecture for resilient digital twins in manufacturing,2021,10.1016/j.cirp.2021.04.049,kept,,{}
+crossref-1a1df52a39,crossref,Large Language Models and Intelligent Agents in Education,2025,10.1007/978-3-032-02675-0_10,kept,,{}
+crossref-897f8bbddf,crossref,AI Agent - defining the next era of intelligent agents,2025,10.20517/aiagent.2025.01,kept,,{}
+crossref-9fa50c6ae9,crossref,2023 22nd IEEE/WIC International Conference on Web Intelligence and Intelligent Agent Technology WI-IAT 2023,2023,10.1109/wi-iat59888.2023.00001,filtered,front_matter,"{""front_matter"": {""matched"": ""venue_title_overlap"", ""jaccard"": 0.8667, ""threshold"": 0.7, ""note"": ""题名与来源名称高度重合且无作者，判定为会议或期刊的整卷记录""}}"
+crossref-c4b29aade0,crossref,2023 22nd IEEE/WIC International Conference on Web Intelligence and Intelligent Agent Technology WI-IAT 2023,2023,10.1109/wi-iat59888.2023.00002,filtered,front_matter,"{""front_matter"": {""matched"": ""venue_title_overlap"", ""jaccard"": 0.8667, ""threshold"": 0.7, ""note"": ""题名与来源名称高度重合且无作者，判定为会议或期刊的整卷记录""}}"
+crossref-3d60d83607,crossref,From large language models to small logic programs: building global explanations from disagreeing local post-hoc explainers,2024,10.1007/s10458-024-09663-8,kept,,{}
+crossref-3bca15abfd,crossref,Autonomous Intelligent Cyber-defense Agent: Introduction and Overview,2023,10.1007/978-3-031-29269-9_1,kept,,{}
+crossref-17f5f85445,crossref,EduLoop-Agent: an End-To-End Personalized Learning Agent with Diagnosis-Recommendation -Feedback Loop for Intelligent Education,2025,10.1109/ieir67391.2025.11491152,kept,,{}
+crossref-02d7561b79,crossref,Should an Intelligent Agent Have Legal Rights?,2026,10.2139/ssrn.7596939,kept,,{}
+crossref-fefc992455,crossref,Industry Chain Agent: Large Language Model-Based Agent for Intelligent Generation of Industry Chain Graph,2025,10.2139/ssrn.5242786,kept,,{}
+crossref-78e70f62d8,crossref,Intelligent Payroll Automation through Multi-Agent NLP and MCP Server Integration,2025,10.21275/sr251001205114,kept,,{}
+crossref-9a17c90809,crossref,Task sequence planning by intelligent agent with context awareness,2022,10.23939/csn2022.01.012,kept,,{}
+crossref-b2b530a53d,crossref,2026 International Conference on Large Models and Intelligent Agent Technologies (LMIAT),2026,10.1109/lmiat70705.2026,filtered,non_research_type,"{""non_research_type"": {""type"": ""proceedings""}}"
+crossref-f3d14b4209,crossref,"Multi-Agent Tool Sharing: Task Allocation, Concurrent Access Coordination, and Consistency Guarantees in Collaborative LLM Agent Systems",2026,10.1109/lmiat70705.2026.11682229,kept,,{}
+crossref-abd92a3bd8,crossref,Deep Reinforcement Learning: From Single-Agent to Multi-Agent,2026,10.54097/my2bvn05,kept,,{}
+crossref-ba206e5303,crossref,Anatomy of an Intelligent Agent,2026,10.1007/978-3-032-21408-9_4,kept,,{}
+crossref-bc5505c780,crossref,Intelligent Search and Planning Algorithms for Reliable AI Agent Navigation,2026,10.54985/peeref.2602p7325413,kept,,{}
+crossref-5193ec271b,crossref,Case Study A: A Prototype Autonomous Intelligent Cyber-Defense Agent,2023,10.1007/978-3-031-29269-9_19,kept,,{}
+crossref-ee07f1abd1,crossref,Design and Development of an Intelligent Agent-Based Supply Chain Simulation System,2023,10.32920/ryerson.14662929.v1,kept,,{}
+crossref-22604d1efb,crossref,Addressing Multi-Agent Interoperability: An Approach for Distributed Multi-Language Encoded Intelligent Agents,2025,10.1109/wi-iat67162.2025.00052,kept,,{}
+crossref-8b4626b3e6,crossref,"Multi-Agent Big Data Governance Framework for Trust, Compliance and Intelligent Decision-Making",2025,10.5220/0014937200005024,kept,,{}
+crossref-b0da62ffcf,crossref,Cracked Bells and Intelligent Detonators: The Modern of Conrad's The Secret Agent,2025,10.3366/edinburgh/9781399543804.003.0010,kept,,{}
+openalex-cc31cba4d3,openalex,Modeling adoption of intelligent agents in medical imaging,2022,10.1016/j.ijhcs.2022.102922,kept,,{}
+openalex-7db759d345,openalex,SmartPlay: A Benchmark for LLMs as Intelligent Agents,2024,10.48550/arxiv.2310.01557,kept,,{}
+openalex-ef9af1963e,openalex,Intelligent agents,2022,10.1016/b978-0-12-822952-1.00016-4,kept,,{}
+openalex-bfec5dbc90,openalex,Genes in Intelligent Agents,2023,10.48550/arxiv.2306.10225,kept,,{}
+openalex-4f39d6c6ba,openalex,INTRODUCTION OF INTELLIGENT AGENTS,2025,10.58532/nbennurgodpsw11n1,kept,,{}
+openalex-83c5d86e0e,openalex,Intelligent Agents and Environment,2024,10.1016/b978-0-323-95502-7.00039-7,filtered,non_research_type,"{""non_research_type"": {""type"": ""reference-entry""}}"
+openalex-198e75205b,openalex,Task Automation Intelligent Agents: A Review,2023,10.3390/fi15060196,kept,,{}
+openalex-dd6f0dcd7b,openalex,Descartes' Intelligent Agent,2022,10.11114/ijsss.v10i6.5731,kept,,{}
+openalex-964f9654f5,openalex,The Rise of Intelligent Agents,2024,10.4324/9781003320852-16,kept,,{}
+openalex-a3fac443d1,openalex,RS-Agent: automating remote sensing tasks through intelligent agent,2026,10.1007/s11432-026-5026-5,kept,,{}
+openalex-e1bde186dd,openalex,Anatomy of an Intelligent Agent,2026,10.1007/978-3-032-21408-9_4,kept,,{}
+openalex-1832a5e055,openalex,AI-BASED INTELLIGENT AGENT,2025,10.58532/nbennurgodpsw4n1,kept,,{}
+openalex-b5f53b5ae6,openalex,Testbed For Intelligent Agent: A survey,2021,10.29304/jqcm.2021.13.2.816,kept,,{}
+openalex-acccd0bec3,openalex,"Learngene: Inheritable ""genes"" in intelligent agents",2025,10.1016/j.artint.2025.104421,kept,,{}
+openalex-87de03fcc7,openalex,Intelligent Agents,2023,10.1201/b23322-4,kept,,{}
+openalex-2bfe7896b6,openalex,Intelligent Agents in Digital Personality,2024,10.1201/9781032628431-9,kept,,{}
+openalex-19edc5f7c0,openalex,Intelligent agents in educational technologies,2026,10.54596/2958-0048-2025-4-182-194,kept,,{}
+openalex-1a31433bbb,openalex,Disaster Assistance Intelligent Agent,2023,10.1109/icccnt56998.2023.10307140,kept,,{}
+openalex-1f31aa3c46,openalex,Explainability increases trust resilience in intelligent agents,2024,10.1111/bjop.12740,kept,,{}
+openalex-d2645bfa86,openalex,An intelligent agent-based architecture for resilient digital twins in manufacturing,2021,10.1016/j.cirp.2021.04.049,kept,,{}
+openalex-5b655de1b7,openalex,Digital optics and optical intelligent agent,2025,10.1063/5.0271341,kept,,{}
+openalex-e6cd1d6b32,openalex,Intelligent Agents in Co-Evolving Knowledge Networks,2021,10.3390/math9010103,kept,,{}
+openalex-66ccb9424a,openalex,Intelligent Agents for Auction-based Federated Learning: A Survey,2024,10.24963/ijcai.2024/912,kept,,{}
+openalex-a7d1696adb,openalex,Intelligent agent for underground engineering,2026,10.1201/9781042001064-202,kept,,{}
+openalex-50319ad704,openalex,Artificial Intelligent Agent Architecture and Clinical Decision-Making in the Healthcare Sector,2024,10.7759/cureus.64115,kept,,{}
+openalex-8ddcd596f9,openalex,A Mathematical Theory of Knowledge for Intelligent Agents,2022,10.20944/preprints202211.0450.v2,kept,,{}
+openalex-49f57995f7,openalex,Human trust and intention to use intelligent agents: the impact of intelligent agents' ability to understand human intentions and emotions,2026,10.1080/00140139.2026.2618599,kept,,{}
+openalex-ebe4a7c1f2,openalex,Intelligent Agents and Supertools,2022,10.1093/oso/9780192845290.003.0013,kept,,{}
+openalex-13ca451842,openalex,Intelligent Agent for Roadway Data Analysis,2021,10.1007/978-3-030-87687-6_10,kept,,{}
+openalex-fcba2e4e19,openalex,Intelligent Agents in Education as the New Frontier of Intelligent Computing,2025,10.4018/979-8-3693-7793-2.ch007,kept,,{}
+openalex-53908864f3,openalex,Intelligent Agents with LLM-based Process Automation,2024,10.1145/3637528.3671646,kept,,{}
+openalex-610a826b75,openalex,Intelligent Agents for Crowdsourced Software Engineering : A Survey,2022,10.1145/3590837.3590868,kept,,{}
+openalex-cf1c7a8d66,openalex,RDguru: An Intelligent Agent for Rare Diseases.,2024,,kept,,{}
+openalex-72a7c123e1,openalex,Prediction of Emotional Empathy in Intelligent Agents to Facilitate Precise Social Interaction,2023,10.3390/app13021163,kept,,{}
+openalex-11b2d5da93,openalex,Artificial Intelligent Agent,2024,10.1201/9781003499466-2,kept,,{}
+openalex-24f87630d3,openalex,Narrative Memory based Intelligent Agents,2025,10.62019/abbdm.v5i1.298,kept,,{}
+openalex-100cddfef2,openalex,Continual Lifelong Learning for Intelligent Agents,2021,10.24963/ijcai.2021/691,kept,,{}
+openalex-edcaa89a59,openalex,"Exploring Large Language Model-Based Intelligent Agents: Definitions, Methods, and Prospects",2026,10.1002/widm.70111,kept,,{}
+openalex-7471207b17,openalex,Intelligent agents for high availability systems,2025,,kept,,{}
+openalex-b3d454c2ac,openalex,Legal adaptation of artificial intelligent agent,2025,10.63677/jqlap.2025.186700,kept,,{}
+openalex-4430796f3c,openalex,Intelligent Agents for Diffused Cyber-Physical Museums,2022,10.1007/978-3-030-96627-0_26,kept,,{}
+openalex-c5f33abc34,openalex,Intelligent Agent and Multi-agent Systems in Augmented Reality,2026,10.1007/978-3-032-04845-5_10,kept,,{}
+openalex-fd2325bc75,openalex,Large Language Models and Intelligent Agents in Education,2025,10.1007/978-3-032-02675-0_10,kept,,{}
+openalex-503ff0207b,openalex,Scaling Intelligent Agents in Combat Simulations for Wargaming,2024,10.48550/arxiv.2402.06694,kept,,{}
+openalex-4d147d8d7a,openalex,An intelligent agent for E-government call center,2022,10.1049/icp.2022.0400,kept,,{}
+openalex-81dfedb6e3,openalex,Derivation of the Operating Mechanism of Intelligent Agents,2026,10.5281/zenodo.20257725,kept,,{}
+openalex-e049111aa3,openalex,RDguru: A Conversational Intelligent Agent for Rare Diseases,2024,10.1109/jbhi.2024.3464555,kept,,{}
+openalex-073a3c2a59,openalex,"Understanding the Design Elements Affecting User Acceptance of Intelligent Agents: Past, Present and Future",2022,10.1007/s10796-021-10230-9,kept,,{}
+openalex-654f19c661,openalex,Framework proposal for adaptive mobile intelligent agents,2021,10.11591/eei.v10i5.2841,kept,,{}
+openalex-3b5797f52e,openalex,Prompting for Socially Intelligent Agents with ChatGPT,2023,10.1145/3570945.3607303,kept,,{}

@@ -1,0 +1,296 @@
+{
+  "built_at": "2026-12-25T02:40:36+00:00",
+  "topic": "intelligent agent",
+  "start_year": 2021,
+  "end_year": 2026,
+  "mailto_used": false,
+  "requests": [
+    {
+      "source": "openalex",
+      "kind": "search",
+      "pages": 1,
+      "per_page": 50,
+      "records": 50,
+      "fetched_at": "2026-12-25T02:41:08+00:00"
+    },
+    {
+      "source": "crossref",
+      "kind": "works-by-doi",
+      "requested": 45,
+      "succeeded": 41,
+      "fetched_at": "2026-12-25T02:42:34+00:00"
+    },
+    {
+      "source": "crossref",
+      "kind": "search",
+      "ok": true,
+      "items": 20,
+      "file": "data/raw/crossref/search.json"
+    },
+    {
+      "source": "arxiv",
+      "kind": "id_list",
+      "requested": 7,
+      "ok": true,
+      "entries": 7,
+      "file": "data/raw/arxiv/id_list.xml"
+    },
+    {
+      "source": "arxiv",
+      "kind": "search",
+      "ok": true,
+      "entries": 20,
+      "file": "data/raw/arxiv/search.xml"
+    }
+  ],
+  "failures": [
+    {
+      "source": "crossref",
+      "doi": "10.48550/arxiv.2310.01557",
+      "error": "RuntimeError: 请求失败：https://api.crossref.org/works/10.48550/arxiv.2310.01557 -> HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "source": "crossref",
+      "doi": "10.48550/arxiv.2306.10225",
+      "error": "RuntimeError: 请求失败：https://api.crossref.org/works/10.48550/arxiv.2306.10225 -> HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "source": "crossref",
+      "doi": "10.48550/arxiv.2402.06694",
+      "error": "RuntimeError: 请求失败：https://api.crossref.org/works/10.48550/arxiv.2402.06694 -> HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "source": "crossref",
+      "doi": "10.5281/zenodo.20257725",
+      "error": "RuntimeError: 请求失败：https://api.crossref.org/works/10.5281/zenodo.20257725 -> HTTPError: HTTP Error 404: Not Found"
+    }
+  ],
+  "files": [
+    {
+      "file": "data/raw/arxiv/id_list.xml",
+      "bytes": 18448,
+      "sha256": "e0b61fe9575bb4ad1de8c621dd970227b8ac0dcf6fdb732c267c308a8e69edc0"
+    },
+    {
+      "file": "data/raw/arxiv/search.xml",
+      "bytes": 47998,
+      "sha256": "07c0d958eecade5ed507ab9e9464e2d8ccd16541687109081881fe3ee5504f51"
+    },
+    {
+      "file": "data/raw/crossref/01e279e18e9e1745.json",
+      "bytes": 16747,
+      "sha256": "58a8e2516a315d64683bbd2551ef1ec6cd15507a4ca8ad11a9fb78b76a337f0f"
+    },
+    {
+      "file": "data/raw/crossref/041ee83c2b46fe36.json",
+      "bytes": 31490,
+      "sha256": "47dcf97c63265465a29199ed4bbfdaff4c099034d547326885b5824fdd44ae4b"
+    },
+    {
+      "file": "data/raw/crossref/0465a62171103e34.json",
+      "bytes": 10715,
+      "sha256": "d5c4b856d58cdd9374a14bd45b77312d12a041b71d9533be48dc6dbc9795ae1f"
+    },
+    {
+      "file": "data/raw/crossref/0f139814d1a3b6c3.json",
+      "bytes": 48987,
+      "sha256": "267cf4f318b77dcf1e978f74e2835f679d55e19d72255ea91014ecfa15fb0b27"
+    },
+    {
+      "file": "data/raw/crossref/1606df824195dcd6.json",
+      "bytes": 8655,
+      "sha256": "78bb479ba5e357336039851b9ec45a68147858ecf1f1588c648ce90d675efc62"
+    },
+    {
+      "file": "data/raw/crossref/16691f22a71378dd.json",
+      "bytes": 2805,
+      "sha256": "68968924fa4ea5081bf604c9422e75f43268ef4ccc9d0816612088c45fe83dd8"
+    },
+    {
+      "file": "data/raw/crossref/1abd03721233abd9.json",
+      "bytes": 2728,
+      "sha256": "eeb1608f5ef35b0cc330be71c21bc5917f1e773bb2e4c5f121a4b473c0f361b1"
+    },
+    {
+      "file": "data/raw/crossref/1fa82adc6615c56c.json",
+      "bytes": 8748,
+      "sha256": "54ba1cd9897cff550397e80d9c0b7ccb0750397f2814896a994e07fa3827b082"
+    },
+    {
+      "file": "data/raw/crossref/2eeaa62341aed5c1.json",
+      "bytes": 42216,
+      "sha256": "2d5753124192f258121b6a1bf0f7b9cd1ee6a86c10ca9682733858b5c7de3f55"
+    },
+    {
+      "file": "data/raw/crossref/31af0a05b1f39015.json",
+      "bytes": 2672,
+      "sha256": "a6786f3fcca096f47090aae99a478a4843d3cb69d7a86db28b5c6fca22ebeb99"
+    },
+    {
+      "file": "data/raw/crossref/343bf104557fbfb3.json",
+      "bytes": 17613,
+      "sha256": "e4e81fa4133b2d3c3f04c7e2f7411cf0f17c16b5a948cb808bfe84c0a52ef244"
+    },
+    {
+      "file": "data/raw/crossref/3e3ba550d7df5a1e.json",
+      "bytes": 22247,
+      "sha256": "008e7f48ceaec09793559d834f58d220d69b53b5b56a03e8bdaa22d5ccfd512b"
+    },
+    {
+      "file": "data/raw/crossref/4558fa4abb3ca7f7.json",
+      "bytes": 3819,
+      "sha256": "9b8daba7569c67abe34a71d04e11897e8a00ef5653c6afc005e7525941e492d7"
+    },
+    {
+      "file": "data/raw/crossref/55976346011524bd.json",
+      "bytes": 1547,
+      "sha256": "13b02121dd4e26071c8d5dda199fe27e9cafecbdf920408075e55ab9da1e4ec8"
+    },
+    {
+      "file": "data/raw/crossref/60eb8651c0634eb7.json",
+      "bytes": 12428,
+      "sha256": "432ad550076ff8733b92cec3790953dd23fb9dd22b68a4647749db88d57d5c6c"
+    },
+    {
+      "file": "data/raw/crossref/64be4923d9ac8a46.json",
+      "bytes": 11181,
+      "sha256": "71c58ab34c41c4109d295786e47afd6c315ec7ce98b7013fdc65a9bc35510e49"
+    },
+    {
+      "file": "data/raw/crossref/6ae25a3a465e7ce5.json",
+      "bytes": 10137,
+      "sha256": "6aaefbc05ee1c647404bca3336e0f4947602b73daa0cd422ddf54a626cd186fe"
+    },
+    {
+      "file": "data/raw/crossref/6e4b9745c2b32b1a.json",
+      "bytes": 1592,
+      "sha256": "8ee52b15a60901457ee5c3efb68b53e27ace6201324cf7111107fb20d560e53a"
+    },
+    {
+      "file": "data/raw/crossref/70113090bc71310e.json",
+      "bytes": 7068,
+      "sha256": "11f69196ee50669b0c24184f8035adbe4adfa262789336ebe6d0e7665c22b7bf"
+    },
+    {
+      "file": "data/raw/crossref/7ab2754a7ee336de.json",
+      "bytes": 2746,
+      "sha256": "630b27479e6f6ccee68f1549a2b5d8ee9e95d795331742f68358c23eaaa4f1ac"
+    },
+    {
+      "file": "data/raw/crossref/7ac3c2a99363338e.json",
+      "bytes": 3070,
+      "sha256": "d7bf6d8b0f1821a8484cbae911cca268be7cb35fbb2d987bec46b0ce4feca80e"
+    },
+    {
+      "file": "data/raw/crossref/7c953651afee3005.json",
+      "bytes": 17771,
+      "sha256": "831abe5efbc3ff9b59c3061da5bc95724ec7ee991444cde07d1ae5eab1de317e"
+    },
+    {
+      "file": "data/raw/crossref/87a43e20baa8b317.json",
+      "bytes": 1594,
+      "sha256": "d192bb61abf31135337c5aec210a96cc4abae018d74e3598780e5febd7a62489"
+    },
+    {
+      "file": "data/raw/crossref/9443988cb6a81cbf.json",
+      "bytes": 3231,
+      "sha256": "dfbc254e7686eaff7f72c0cffa6cd95244ef8f3be0c9cc1caa01ff22e3a10a0e"
+    },
+    {
+      "file": "data/raw/crossref/954582061e24786d.json",
+      "bytes": 44090,
+      "sha256": "0edd99934e6882a806e2a755f2a5d141f39796d54156ba5fdaef9d310be1d660"
+    },
+    {
+      "file": "data/raw/crossref/99e5e06aa3e1675e.json",
+      "bytes": 8817,
+      "sha256": "b2b53ec9d5af6a34be28a47ac009b6748aaa59368c80a6da13b77afd2c279f8f"
+    },
+    {
+      "file": "data/raw/crossref/9c654a73b435b8cd.json",
+      "bytes": 2554,
+      "sha256": "67330ab8d2734d11931d6d45dda265d256ec5619c321d9eaa745f7bece10cd48"
+    },
+    {
+      "file": "data/raw/crossref/9f641210fc2ab768.json",
+      "bytes": 2157,
+      "sha256": "abd54813b1b209e28e3732c5c31da41d14c1b9d7f8a3f85970b171fa784e7510"
+    },
+    {
+      "file": "data/raw/crossref/a0dbadbeac3a8dc8.json",
+      "bytes": 2079,
+      "sha256": "74d9ae9867b1bde6c43383b8f772542a3c8d41bab8f8725e2d67bef1dfb51f3c"
+    },
+    {
+      "file": "data/raw/crossref/a365530b7ab13813.json",
+      "bytes": 12678,
+      "sha256": "53e87bd224b020fa3252b21ff95eb65e572ca53bc0c96b79995cb542dbc8b2d0"
+    },
+    {
+      "file": "data/raw/crossref/a50785d687a1c1e3.json",
+      "bytes": 2764,
+      "sha256": "1c464ea0d3fae9a6ff4ada8045ee8a9c21c947b27812071efc312656c9bf2674"
+    },
+    {
+      "file": "data/raw/crossref/ac4e2eee4e9c70c0.json",
+      "bytes": 19381,
+      "sha256": "119ba2c8b2b998db10773ad5f3da36e6efae4f1d561c8ecbbeee7687d041be32"
+    },
+    {
+      "file": "data/raw/crossref/ac50bf27480a165c.json",
+      "bytes": 2314,
+      "sha256": "539085d1f041cdf6668b488bed533dec9c9e5f914c394ade8d63e89f769ffc77"
+    },
+    {
+      "file": "data/raw/crossref/aef074c6bd7f28b5.json",
+      "bytes": 20653,
+      "sha256": "abf6e1dc1a45dc2228f62a17338cf486fef062645ba6ea7fa8138b153282085a"
+    },
+    {
+      "file": "data/raw/crossref/d2f58127d1ec9283.json",
+      "bytes": 1871,
+      "sha256": "907a2b2294df6471e8ee19f1c2e4e76fe1beb62deab0cca8ecaa6c0cdd415547"
+    },
+    {
+      "file": "data/raw/crossref/e31c7cd778c97ef6.json",
+      "bytes": 3651,
+      "sha256": "dda6ba8ca356e3663021b90575eb1755bc891885c5044645f837d4b329027007"
+    },
+    {
+      "file": "data/raw/crossref/e327c49bfaea4e66.json",
+      "bytes": 7506,
+      "sha256": "006cef95cb720005442dd19cc712eac62ad62f6f28916b65378fcece7a1d69f3"
+    },
+    {
+      "file": "data/raw/crossref/f664c57dcc3b66b5.json",
+      "bytes": 45938,
+      "sha256": "8499eacacf609c8af2134bba6e36ffa0a7ffefdbd7b7e85073d6744f61da6b45"
+    },
+    {
+      "file": "data/raw/crossref/faa7e43e08836da7.json",
+      "bytes": 3765,
+      "sha256": "2ad11ea877a33e978a2e2645fd32f8a00c0060edd7d071663af8fd33906dead7"
+    },
+    {
+      "file": "data/raw/crossref/fbb205d90a61bd85.json",
+      "bytes": 8335,
+      "sha256": "67c0881fb22e18d1d6cb9b76252689bffc4c06c52b6ab2d796b67625ad69bf27"
+    },
+    {
+      "file": "data/raw/crossref/ff2c54dd796157ce.json",
+      "bytes": 9491,
+      "sha256": "165a06c4ff8e432afb5ff35583d7e5b88047ea57f312e587090953e299632b78"
+    },
+    {
+      "file": "data/raw/crossref/search.json",
+      "bytes": 107423,
+      "sha256": "bb041555336763e960fe71b558767ad9cd10777429c848f1437aba92f5bdcc20"
+    },
+    {
+      "file": "data/raw/openalex/search_p1.json",
+      "bytes": 891204,
+      "sha256": "dd30541f2b27bbf3e3f6562bcbccfc5107a35dba94b37b41d14d9bd62fa54920"
+    }
+  ],
+  "finished_at": "2026-12-25T02:43:05+00:00"
+}

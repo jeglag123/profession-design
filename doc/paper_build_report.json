@@ -1,0 +1,68 @@
+{
+  "output": "/mnt/work/project/doc/专项设计论文.docx",
+  "citations_total": 22,
+  "references_used": 20,
+  "references_total": 20,
+  "unused_reference_keys": [],
+  "missing_reference_keys": [],
+  "blocks": {
+    "chapters": {
+      "ch01.md": {
+        "headings": 6,
+        "figures": 0,
+        "tables": 0,
+        "paragraphs": 11
+      },
+      "ch02.md": {
+        "headings": 6,
+        "figures": 0,
+        "tables": 1,
+        "paragraphs": 11
+      },
+      "ch03.md": {
+        "headings": 5,
+        "figures": 0,
+        "tables": 2,
+        "paragraphs": 10
+      },
+      "ch04.md": {
+        "headings": 10,
+        "figures": 3,
+        "tables": 7,
+        "paragraphs": 19
+      },
+      "ch05.md": {
+        "headings": 9,
+        "figures": 9,
+        "tables": 1,
+        "paragraphs": 17
+      },
+      "ch06.md": {
+        "headings": 13,
+        "figures": 4,
+        "tables": 5,
+        "paragraphs": 25
+      },
+      "ch07.md": {
+        "headings": 3,
+        "figures": 0,
+        "tables": 0,
+        "paragraphs": 6
+      }
+    },
+    "tail": {
+      "ack.md": {
+        "headings": 1,
+        "figures": 0,
+        "tables": 0,
+        "paragraphs": 2
+      },
+      "appendix.md": {
+        "headings": 3,
+        "figures": 0,
+        "tables": 3,
+        "paragraphs": 12
+      }
+    }
+  }
+}
